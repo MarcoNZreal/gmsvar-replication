@@ -1,0 +1,40 @@
+
+===== full (N = 202), p = 3 (AIC order 3): 6 contemporaneous, 14 lagged links =====
+  cons    -> gdp     adjacency 1.00, fitted direction 0.72, reversed 0.28
+  inv     -> gdp     adjacency 1.00, fitted direction 0.76, reversed 0.24
+  dunemp  -> cons    adjacency 0.81, fitted direction 0.35, reversed 0.47
+  dunemp  -> inv     adjacency 0.95, fitted direction 0.55, reversed 0.40
+  dtbill  -> infl    adjacency 0.88, fitted direction 0.34, reversed 0.54
+  dunemp  -> dtbill  adjacency 0.95, fitted direction 0.62, reversed 0.33
+  innovation s.d.: gdp 0.32, cons 0.55, inv 3.09, infl 0.52, dtbill 0.76, dunemp 0.24 
+  mean share of resamples keeping each fitted arrow: 0.56
+
+===== early (N = 99), p = 3 (AIC order 2): 6 contemporaneous, 14 lagged links =====
+  cons    -> gdp     adjacency 1.00, fitted direction 0.67, reversed 0.33
+  inv     -> gdp     adjacency 1.00, fitted direction 0.70, reversed 0.30
+  dunemp  -> inv     adjacency 0.81, fitted direction 0.52, reversed 0.29
+  dtbill  -> infl    adjacency 0.81, fitted direction 0.29, reversed 0.51
+  dunemp  -> dtbill  adjacency 0.95, fitted direction 0.60, reversed 0.35
+  cons    -> dunemp  adjacency 0.77, fitted direction 0.51, reversed 0.26
+  innovation s.d.: gdp 0.37, cons 0.71, inv 3.68, infl 0.42, dtbill 0.95, dunemp 0.24 
+  mean share of resamples keeping each fitted arrow: 0.55
+
+===== early (N = 99), p = 2 (AIC order 2): 6 contemporaneous, 10 lagged links =====
+  cons    -> gdp     adjacency 1.00, fitted direction 0.81, reversed 0.19
+  inv     -> gdp     adjacency 1.00, fitted direction 0.72, reversed 0.27
+  dunemp  -> inv     adjacency 0.87, fitted direction 0.53, reversed 0.34
+  dtbill  -> infl    adjacency 0.84, fitted direction 0.52, reversed 0.33
+  dunemp  -> dtbill  adjacency 0.90, fitted direction 0.47, reversed 0.43
+  cons    -> dunemp  adjacency 0.85, fitted direction 0.54, reversed 0.30
+  innovation s.d.: gdp 0.37, cons 0.72, inv 3.66, infl 0.47, dtbill 0.95, dunemp 0.26 
+  mean share of resamples keeping each fitted arrow: 0.60
+
+===== late (N = 103), p = 3 (AIC order 4): 6 contemporaneous, 14 lagged links =====
+  cons    -> gdp     adjacency 1.00, fitted direction 0.56, reversed 0.44
+  inv     -> gdp     adjacency 1.00, fitted direction 0.65, reversed 0.35
+  infl    -> gdp     adjacency 0.38, fitted direction 0.26, reversed 0.11
+  infl    -> dtbill  adjacency 0.50, fitted direction 0.29, reversed 0.22
+  cons    -> dunemp  adjacency 0.20, fitted direction 0.10, reversed 0.10
+  inv     -> dunemp  adjacency 0.49, fitted direction 0.31, reversed 0.18
+  innovation s.d.: gdp 0.22, cons 0.41, inv 2.45, infl 0.53, dtbill 0.44, dunemp 0.14 
+  mean share of resamples keeping each fitted arrow: 0.36

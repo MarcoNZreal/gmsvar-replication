@@ -1,0 +1,4 @@
+PC-ts alpha=.01 M1 n=1000: class recovered 26/30, mean skeleton errors 0.10, 0.0s/fit
+PC-ts alpha=.01 M1 n=20000: class recovered 30/30, mean skeleton errors 0.00, 0.1s/fit
+PC-ts alpha=.01 M2 n=1000: class recovered 0/5, mean skeleton errors 49.80, 0.4s/fit
+PC-ts alpha=.01 M2 n=20000: class recovered 0/5, mean skeleton errors 28.60, 0.5s/fit

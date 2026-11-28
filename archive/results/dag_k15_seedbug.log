@@ -1,0 +1,5 @@
+K15 n=300 done (943s)
+K15 n=1000 done (1095s)
+K15 n=3000 done (2257s)
+K15 n=10000 done (2827s)
+total 2826.848 s

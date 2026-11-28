@@ -1,0 +1,10 @@
+R7 n=100 reps=1000 done (10s)
+R7 n=200 reps=1000 done (10s)
+R7 n=500 reps=1000 done (21s)
+R7 n=1000 reps=1000 done (25s)
+R7 n=2000 reps=1000 done (45s)
+R7 n=5000 reps=500 done (49s)
+R7 n=10000 reps=300 done (73s)
+R7 n=20000 reps=200 done (94s)
+R7 n=50000 reps=200 done (168s)
+total 167.675 s

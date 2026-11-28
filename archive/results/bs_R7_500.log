@@ -1,0 +1,6 @@
+  gamma  same   dscore err_ge err_bs
+1   0.0 0.375 2.080052  8.675  8.500
+2   0.5 0.575 1.189350  8.950  8.975
+  gamma nodes node_same node_gap_max
+1   0.0 17920     13369     280.2056
+2   0.5 17920     13776     415.0173

@@ -1,0 +1,15 @@
+M1 companion max |eig| = 0.7746 (min root modulus 1.291)
+M2 companion max |eig| = 0.9967 (min root modulus 1.003)
+[PASS] Model 1 root modulus matches thesis Appendix B (1.291)
+[PASS] Model 1 exact truth reproduces thesis Table 6.4
+[PASS] Model 1: 21 scored cells, 11 true edges (thesis counted 24/14 incl. 3 diagonal cells)
+[PASS] Model 1: closed-form zeros agree with population partial correlations
+[PASS] Model 2: closed-form zeros agree with population partial correlations
+max |sample - population| partial corr (n=4e5): 0.0023
+[PASS] sample partial correlations converge to population values
+M2: 168 scored cells, 123 true edges; true-edge |pcorr| < .05: 19, < .02: 9
+Bonferroni t crit M=36, df=465: 3.216 ; unadjusted FWER with 22 nulls: 0.676
+[PASS] Meek R1-R3 vs brute force: 300/300 agree
+[PASS] Model 1, n = 20000, no CIG: DAG class recovered
+[PASS] Model 1, n = 20000, SIN-CIG candidates: DAG class recovered
+[PASS] t-based and Fisher-z p-values induce the same edge ranking

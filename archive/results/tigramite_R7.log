@@ -1,0 +1,4 @@
+{'model': 'R7', 'n': 500, 'alpha': 0.01, 'reps': 20, 'skel_err': np.float64(24.55), 'sec': np.float64(1.3423741698265075)}
+{'model': 'R7', 'n': 500, 'alpha': 0.05, 'reps': 20, 'skel_err': np.float64(22.9), 'sec': np.float64(1.7662674069404602)}
+{'model': 'R7', 'n': 2000, 'alpha': 0.01, 'reps': 20, 'skel_err': np.float64(18.45), 'sec': np.float64(15.585605120658874)}
+{'model': 'R7', 'n': 2000, 'alpha': 0.05, 'reps': 20, 'skel_err': np.float64(16.6), 'sec': np.float64(4.5891306638717655)}

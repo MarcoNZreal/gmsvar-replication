@@ -1,0 +1,7 @@
+"","n_edges","shared","only_other","only_gmsvar"
+"VAR residual partial correlations, t test .05",8,7,1,0
+"VAR residual partial correlations, BIC cutoff",7,6,1,1
+"PC-ts, alpha = .01",5,5,0,2
+"PC-ts, alpha = .05",6,6,0,1
+"gmsvar, BIC-cutoff CIG",7,6,1,1
+"gmsvar, lag order 1 (BIC)",6,6,0,1

@@ -1,0 +1,25 @@
+"from","to","status","identified_by","adjacency","arrow","reversed","block"
+"cons","gdp","compelled","contemporaneous graph",1,0.76,0.24,4
+"inv","gdp","compelled","contemporaneous graph",1,0.782,0.218,4
+"dunemp","cons","compelled","lag exclusions",0.87,0.415,0.455,4
+"dunemp","inv","compelled","lag exclusions",0.975,0.529,0.446,4
+"dtbill","infl","compelled","lag exclusions",0.895,0.453,0.442,4
+"dunemp","dtbill","compelled","lag exclusions",0.935,0.598,0.337,4
+"cons","gdp","compelled","contemporaneous graph",1,0.713,0.287,8
+"inv","gdp","compelled","contemporaneous graph",1,0.75,0.25,8
+"dunemp","cons","compelled","lag exclusions",0.81,0.355,0.455,8
+"dunemp","inv","compelled","lag exclusions",0.939,0.532,0.407,8
+"dtbill","infl","compelled","lag exclusions",0.887,0.346,0.541,8
+"dunemp","dtbill","compelled","lag exclusions",0.952,0.633,0.319,8
+"cons","gdp","compelled","contemporaneous graph",1,0.668,0.332,12
+"inv","gdp","compelled","contemporaneous graph",1,0.725,0.275,12
+"dunemp","cons","compelled","lag exclusions",0.781,0.303,0.478,12
+"dunemp","inv","compelled","lag exclusions",0.924,0.571,0.353,12
+"dtbill","infl","compelled","lag exclusions",0.876,0.338,0.538,12
+"dunemp","dtbill","compelled","lag exclusions",0.971,0.63,0.341,12
+"cons","gdp","compelled","contemporaneous graph",1,0.608,0.392,20
+"inv","gdp","compelled","contemporaneous graph",1,0.677,0.323,20
+"dunemp","cons","compelled","lag exclusions",0.702,0.252,0.45,20
+"dunemp","inv","compelled","lag exclusions",0.931,0.621,0.31,20
+"dtbill","infl","compelled","lag exclusions",0.929,0.406,0.523,20
+"dunemp","dtbill","compelled","lag exclusions",0.996,0.648,0.348,20

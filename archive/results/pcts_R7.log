@@ -1,0 +1,4 @@
+R7 n=500 alpha=0.01 reps=20 PC-ts skel_err=19.45
+R7 n=500 alpha=0.05 reps=20 PC-ts skel_err=17.35
+R7 n=2000 alpha=0.01 reps=20 PC-ts skel_err=8.60
+R7 n=2000 alpha=0.05 reps=20 PC-ts skel_err=8.40

@@ -1,0 +1,11 @@
+n = 202, 200 series; truth: 6 compelled contemporaneous arrows, 14 lagged links
+mean over series (of the 6 true arrows):
+lag_err  cc_err A_right A_wrong  A_free B_right B_wrong  B_free C_right C_wrong 
+   4.97    0.96    5.58    0.32    0.10    5.58    0.32    0.10    6.00    0.00 
+ C_free 
+   0.00 
+
+A: all estimated.  B: estimated contemporaneous + true lags.  C: true contemporaneous + estimated lags.
+correlation of lag errors with number of arrows right under A: -0.54 
+series with lag errors <= median (4): right 5.87 wrong 0.09 free 0.04 | above: right 5.27 wrong 0.58 free 0.15
+series with no lag error: 4 ; their mean right/wrong/free under A: 6 0 0 

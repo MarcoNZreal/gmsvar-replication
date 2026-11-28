@@ -1,0 +1,1001 @@
+"variant","design","n","rep","method","cc_FP","cc_FN","cl_FP","cl_FN","comp","right","wrong","undec","miss","free","free_oriented"
+"weak_dynamics",1,500,1,"BIC",0,0,5,24,8,6,2,0,0,0,0
+"weak_dynamics",1,500,1,"EBIC",1,1,2,30,8,4,3,0,1,0,0
+"weak_dynamics",1,500,1,"EBIC + t-test screen",1,1,1,29,8,4,3,0,1,0,0
+"weak_dynamics",1,500,1,"EBIC, arrows from contemporaneous graph only",1,1,2,30,8,2,1,4,1,0,0
+"weak_dynamics",1,500,1,"residual search, EBIC",0,1,NA,NA,8,3,0,4,1,0,0
+"weak_dynamics",1,500,2,"BIC",2,1,7,27,8,4,3,0,1,0,0
+"weak_dynamics",1,500,2,"EBIC",0,1,4,32,8,4,3,0,1,0,0
+"weak_dynamics",1,500,2,"EBIC + t-test screen",0,1,2,29,8,5,2,0,1,0,0
+"weak_dynamics",1,500,2,"EBIC, arrows from contemporaneous graph only",0,1,4,32,8,4,1,2,1,0,0
+"weak_dynamics",1,500,2,"residual search, EBIC",0,1,NA,NA,8,4,1,2,1,0,0
+"weak_dynamics",1,500,3,"BIC",0,1,9,28,8,3,4,0,1,0,0
+"weak_dynamics",1,500,3,"EBIC",0,1,2,28,8,4,3,0,1,0,0
+"weak_dynamics",1,500,3,"EBIC + t-test screen",0,1,2,30,8,4,3,0,1,0,0
+"weak_dynamics",1,500,3,"EBIC, arrows from contemporaneous graph only",0,1,2,28,8,3,2,2,1,0,0
+"weak_dynamics",1,500,3,"residual search, EBIC",0,1,NA,NA,8,3,0,4,1,0,0
+"weak_dynamics",1,500,4,"BIC",0,1,5,29,8,4,3,0,1,0,0
+"weak_dynamics",1,500,4,"EBIC",0,1,3,31,8,4,3,0,1,0,0
+"weak_dynamics",1,500,4,"EBIC + t-test screen",0,1,1,31,8,4,3,0,1,0,0
+"weak_dynamics",1,500,4,"EBIC, arrows from contemporaneous graph only",0,1,3,31,8,3,0,4,1,0,0
+"weak_dynamics",1,500,4,"residual search, EBIC",0,1,NA,NA,8,3,0,4,1,0,0
+"weak_dynamics",1,500,5,"BIC",0,0,3,22,8,5,3,0,0,0,0
+"weak_dynamics",1,500,5,"EBIC",0,0,1,24,8,5,3,0,0,0,0
+"weak_dynamics",1,500,5,"EBIC + t-test screen",0,1,0,30,8,6,1,0,1,0,0
+"weak_dynamics",1,500,5,"EBIC, arrows from contemporaneous graph only",0,0,1,24,8,3,0,5,0,0,0
+"weak_dynamics",1,500,5,"residual search, EBIC",0,1,NA,NA,8,3,0,4,1,0,0
+"weak_dynamics",1,2000,1,"BIC",0,0,2,12,8,8,0,0,0,0,0
+"weak_dynamics",1,2000,1,"EBIC",0,0,1,16,8,8,0,0,0,0,0
+"weak_dynamics",1,2000,1,"EBIC + t-test screen",1,1,4,23,8,4,3,0,1,0,0
+"weak_dynamics",1,2000,1,"EBIC, arrows from contemporaneous graph only",0,0,1,16,8,3,0,5,0,0,0
+"weak_dynamics",1,2000,1,"residual search, EBIC",0,1,NA,NA,8,3,0,4,1,0,0
+"weak_dynamics",1,2000,2,"BIC",0,0,2,14,8,7,1,0,0,0,0
+"weak_dynamics",1,2000,2,"EBIC",0,1,2,15,8,6,1,0,1,0,0
+"weak_dynamics",1,2000,2,"EBIC + t-test screen",0,1,4,17,8,5,2,0,1,0,0
+"weak_dynamics",1,2000,2,"EBIC, arrows from contemporaneous graph only",0,1,2,15,8,3,0,4,1,0,0
+"weak_dynamics",1,2000,2,"residual search, EBIC",0,1,NA,NA,8,3,0,4,1,0,0
+"weak_dynamics",1,2000,3,"BIC",0,0,0,12,8,8,0,0,0,0,0
+"weak_dynamics",1,2000,3,"EBIC",0,0,0,15,8,8,0,0,0,0,0
+"weak_dynamics",1,2000,3,"EBIC + t-test screen",0,1,3,18,8,6,1,0,1,0,0
+"weak_dynamics",1,2000,3,"EBIC, arrows from contemporaneous graph only",0,0,0,15,8,3,0,5,0,0,0
+"weak_dynamics",1,2000,3,"residual search, EBIC",0,1,NA,NA,8,3,0,4,1,0,0
+"weak_dynamics",1,2000,4,"BIC",0,0,2,13,8,7,1,0,0,0,0
+"weak_dynamics",1,2000,4,"EBIC",0,1,2,16,8,6,1,0,1,0,0
+"weak_dynamics",1,2000,4,"EBIC + t-test screen",0,0,3,19,8,7,1,0,0,0,0
+"weak_dynamics",1,2000,4,"EBIC, arrows from contemporaneous graph only",0,1,2,16,8,3,0,4,1,0,0
+"weak_dynamics",1,2000,4,"residual search, EBIC",0,1,NA,NA,8,3,0,4,1,0,0
+"weak_dynamics",1,2000,5,"BIC",0,1,4,13,8,6,1,0,1,0,0
+"weak_dynamics",1,2000,5,"EBIC",0,1,2,15,8,6,1,0,1,0,0
+"weak_dynamics",1,2000,5,"EBIC + t-test screen",0,1,2,18,8,5,2,0,1,0,0
+"weak_dynamics",1,2000,5,"EBIC, arrows from contemporaneous graph only",0,1,2,15,8,3,0,4,1,0,0
+"weak_dynamics",1,2000,5,"residual search, EBIC",0,1,NA,NA,8,3,0,4,1,0,0
+"weak_dynamics",2,500,1,"BIC",0,0,5,22,8,3,5,0,0,0,0
+"weak_dynamics",2,500,1,"EBIC",0,1,2,30,8,4,3,0,1,0,0
+"weak_dynamics",2,500,1,"EBIC + t-test screen",0,0,1,29,8,5,3,0,0,0,0
+"weak_dynamics",2,500,1,"EBIC, arrows from contemporaneous graph only",0,1,2,30,8,2,0,5,1,0,0
+"weak_dynamics",2,500,1,"residual search, EBIC",0,1,NA,NA,8,2,0,5,1,0,0
+"weak_dynamics",2,500,2,"BIC",0,0,3,22,8,6,2,0,0,0,0
+"weak_dynamics",2,500,2,"EBIC",0,0,2,23,8,6,2,0,0,0,0
+"weak_dynamics",2,500,2,"EBIC + t-test screen",0,0,3,27,8,4,4,0,0,0,0
+"weak_dynamics",2,500,2,"EBIC, arrows from contemporaneous graph only",0,0,2,23,8,0,0,8,0,0,0
+"weak_dynamics",2,500,2,"residual search, EBIC",0,1,NA,NA,8,2,0,5,1,0,0
+"weak_dynamics",2,500,3,"BIC",0,0,3,20,8,7,1,0,0,0,0
+"weak_dynamics",2,500,3,"EBIC",0,0,0,26,8,7,1,0,0,0,0
+"weak_dynamics",2,500,3,"EBIC + t-test screen",0,0,0,26,8,7,1,0,0,0,0
+"weak_dynamics",2,500,3,"EBIC, arrows from contemporaneous graph only",0,0,0,26,8,0,0,8,0,0,0
+"weak_dynamics",2,500,3,"residual search, EBIC",0,1,NA,NA,8,2,0,5,1,0,0
+"weak_dynamics",2,500,4,"BIC",1,0,5,24,8,6,2,0,0,0,0
+"weak_dynamics",2,500,4,"EBIC",0,0,3,26,8,5,3,0,0,0,0
+"weak_dynamics",2,500,4,"EBIC + t-test screen",0,0,2,25,8,5,3,0,0,0,0
+"weak_dynamics",2,500,4,"EBIC, arrows from contemporaneous graph only",0,0,3,26,8,0,0,8,0,0,0
+"weak_dynamics",2,500,4,"residual search, EBIC",0,0,NA,NA,8,1,5,2,0,0,0
+"weak_dynamics",2,500,5,"BIC",0,0,6,26,8,6,2,0,0,0,0
+"weak_dynamics",2,500,5,"EBIC",0,0,3,29,8,7,1,0,0,0,0
+"weak_dynamics",2,500,5,"EBIC + t-test screen",0,0,2,29,8,6,2,0,0,0,0
+"weak_dynamics",2,500,5,"EBIC, arrows from contemporaneous graph only",0,0,3,29,8,0,0,8,0,0,0
+"weak_dynamics",2,500,5,"residual search, EBIC",0,0,NA,NA,8,0,0,8,0,0,0
+"weak_dynamics",2,2000,1,"BIC",0,0,1,6,8,8,0,0,0,0,0
+"weak_dynamics",2,2000,1,"EBIC",0,0,1,7,8,8,0,0,0,0,0
+"weak_dynamics",2,2000,1,"EBIC + t-test screen",0,0,1,11,8,6,2,0,0,0,0
+"weak_dynamics",2,2000,1,"EBIC, arrows from contemporaneous graph only",0,0,1,7,8,0,0,8,0,0,0
+"weak_dynamics",2,2000,1,"residual search, EBIC",0,0,NA,NA,8,0,0,8,0,0,0
+"weak_dynamics",2,2000,2,"BIC",0,0,4,14,8,7,1,0,0,0,0
+"weak_dynamics",2,2000,2,"EBIC",0,0,2,15,8,7,1,0,0,0,0
+"weak_dynamics",2,2000,2,"EBIC + t-test screen",0,0,2,16,8,7,1,0,0,0,0
+"weak_dynamics",2,2000,2,"EBIC, arrows from contemporaneous graph only",0,0,2,15,8,0,0,8,0,0,0
+"weak_dynamics",2,2000,2,"residual search, EBIC",0,0,NA,NA,8,0,0,8,0,0,0
+"weak_dynamics",2,2000,3,"BIC",0,0,1,9,8,7,1,0,0,0,0
+"weak_dynamics",2,2000,3,"EBIC",0,0,1,14,8,7,1,0,0,0,0
+"weak_dynamics",2,2000,3,"EBIC + t-test screen",0,0,1,15,8,7,1,0,0,0,0
+"weak_dynamics",2,2000,3,"EBIC, arrows from contemporaneous graph only",0,0,1,14,8,0,0,8,0,0,0
+"weak_dynamics",2,2000,3,"residual search, EBIC",0,0,NA,NA,8,1,5,2,0,0,0
+"weak_dynamics",2,2000,4,"BIC",0,0,8,19,8,4,4,0,0,0,0
+"weak_dynamics",2,2000,4,"EBIC",0,0,6,19,8,4,4,0,0,0,0
+"weak_dynamics",2,2000,4,"EBIC + t-test screen",0,0,3,14,8,7,1,0,0,0,0
+"weak_dynamics",2,2000,4,"EBIC, arrows from contemporaneous graph only",0,0,6,19,8,0,0,8,0,0,0
+"weak_dynamics",2,2000,4,"residual search, EBIC",0,0,NA,NA,8,0,0,8,0,0,0
+"weak_dynamics",2,2000,5,"BIC",0,0,0,8,8,8,0,0,0,0,0
+"weak_dynamics",2,2000,5,"EBIC",0,0,0,11,8,8,0,0,0,0,0
+"weak_dynamics",2,2000,5,"EBIC + t-test screen",0,0,3,15,8,7,1,0,0,0,0
+"weak_dynamics",2,2000,5,"EBIC, arrows from contemporaneous graph only",0,0,0,11,8,0,0,8,0,0,0
+"weak_dynamics",2,2000,5,"residual search, EBIC",0,0,NA,NA,8,1,5,2,0,0,0
+"weak_dynamics",3,500,1,"BIC",0,0,3,25,7,5,2,0,0,0,0
+"weak_dynamics",3,500,1,"EBIC",0,2,1,27,7,2,3,0,2,0,0
+"weak_dynamics",3,500,1,"EBIC + t-test screen",0,2,1,27,7,2,3,0,2,0,0
+"weak_dynamics",3,500,1,"EBIC, arrows from contemporaneous graph only",0,2,1,27,7,2,3,0,2,0,0
+"weak_dynamics",3,500,1,"residual search, EBIC",0,1,NA,NA,7,2,3,1,1,0,0
+"weak_dynamics",3,500,2,"BIC",0,0,2,23,7,5,2,0,0,0,0
+"weak_dynamics",3,500,2,"EBIC",0,0,1,25,7,6,1,0,0,0,0
+"weak_dynamics",3,500,2,"EBIC + t-test screen",0,0,1,28,7,6,1,0,0,0,0
+"weak_dynamics",3,500,2,"EBIC, arrows from contemporaneous graph only",0,0,1,25,7,0,0,7,0,0,0
+"weak_dynamics",3,500,2,"residual search, EBIC",0,1,NA,NA,7,2,3,1,1,0,0
+"weak_dynamics",3,500,3,"BIC",1,1,5,28,7,3,3,0,1,0,0
+"weak_dynamics",3,500,3,"EBIC",1,1,4,32,7,3,3,0,1,0,0
+"weak_dynamics",3,500,3,"EBIC + t-test screen",0,0,0,32,7,5,1,1,0,0,0
+"weak_dynamics",3,500,3,"EBIC, arrows from contemporaneous graph only",1,1,4,32,7,1,3,2,1,0,0
+"weak_dynamics",3,500,3,"residual search, EBIC",0,1,NA,NA,7,2,3,1,1,0,0
+"weak_dynamics",3,500,4,"BIC",1,0,1,26,7,5,2,0,0,0,0
+"weak_dynamics",3,500,4,"EBIC",0,2,0,30,7,2,3,0,2,0,0
+"weak_dynamics",3,500,4,"EBIC + t-test screen",0,2,0,31,7,2,3,0,2,0,0
+"weak_dynamics",3,500,4,"EBIC, arrows from contemporaneous graph only",0,2,0,30,7,2,3,0,2,0,0
+"weak_dynamics",3,500,4,"residual search, EBIC",0,2,NA,NA,7,2,3,0,2,0,0
+"weak_dynamics",3,500,5,"BIC",0,0,0,23,7,5,2,0,0,0,0
+"weak_dynamics",3,500,5,"EBIC",0,0,0,24,7,5,2,0,0,0,0
+"weak_dynamics",3,500,5,"EBIC + t-test screen",0,1,0,28,7,2,4,0,1,0,0
+"weak_dynamics",3,500,5,"EBIC, arrows from contemporaneous graph only",0,0,0,24,7,0,0,7,0,0,0
+"weak_dynamics",3,500,5,"residual search, EBIC",0,2,NA,NA,7,1,1,3,2,0,0
+"weak_dynamics",3,2000,1,"BIC",0,0,1,12,7,6,1,0,0,0,0
+"weak_dynamics",3,2000,1,"EBIC",0,0,0,15,7,6,1,0,0,0,0
+"weak_dynamics",3,2000,1,"EBIC + t-test screen",0,0,1,18,7,5,2,0,0,0,0
+"weak_dynamics",3,2000,1,"EBIC, arrows from contemporaneous graph only",0,0,0,15,7,0,0,7,0,0,0
+"weak_dynamics",3,2000,1,"residual search, EBIC",0,1,NA,NA,7,2,3,1,1,0,0
+"weak_dynamics",3,2000,2,"BIC",1,0,2,15,7,5,2,0,0,0,0
+"weak_dynamics",3,2000,2,"EBIC",1,0,1,16,7,5,2,0,0,0,0
+"weak_dynamics",3,2000,2,"EBIC + t-test screen",0,0,1,16,7,6,1,0,0,0,0
+"weak_dynamics",3,2000,2,"EBIC, arrows from contemporaneous graph only",1,0,1,16,7,0,0,7,0,0,0
+"weak_dynamics",3,2000,2,"residual search, EBIC",0,1,NA,NA,7,2,3,1,1,0,0
+"weak_dynamics",3,2000,3,"BIC",0,0,0,9,7,7,0,0,0,0,0
+"weak_dynamics",3,2000,3,"EBIC",0,0,0,13,7,6,1,0,0,0,0
+"weak_dynamics",3,2000,3,"EBIC + t-test screen",0,0,0,17,7,5,2,0,0,0,0
+"weak_dynamics",3,2000,3,"EBIC, arrows from contemporaneous graph only",0,0,0,13,7,0,0,7,0,0,0
+"weak_dynamics",3,2000,3,"residual search, EBIC",0,1,NA,NA,7,2,3,1,1,0,0
+"weak_dynamics",3,2000,4,"BIC",0,0,2,11,7,6,1,0,0,0,0
+"weak_dynamics",3,2000,4,"EBIC",0,0,1,13,7,6,1,0,0,0,0
+"weak_dynamics",3,2000,4,"EBIC + t-test screen",0,0,1,15,7,6,1,0,0,0,0
+"weak_dynamics",3,2000,4,"EBIC, arrows from contemporaneous graph only",0,0,1,13,7,0,0,7,0,0,0
+"weak_dynamics",3,2000,4,"residual search, EBIC",0,1,NA,NA,7,2,3,1,1,0,0
+"weak_dynamics",3,2000,5,"BIC",1,0,2,14,7,6,1,0,0,0,0
+"weak_dynamics",3,2000,5,"EBIC",0,0,0,16,7,6,1,0,0,0,0
+"weak_dynamics",3,2000,5,"EBIC + t-test screen",0,0,0,17,7,6,1,0,0,0,0
+"weak_dynamics",3,2000,5,"EBIC, arrows from contemporaneous graph only",0,0,0,16,7,0,0,7,0,0,0
+"weak_dynamics",3,2000,5,"residual search, EBIC",0,0,NA,NA,7,0,0,7,0,0,0
+"weak_dynamics",4,500,1,"BIC",0,0,2,26,4,2,2,0,0,0,0
+"weak_dynamics",4,500,1,"EBIC",0,0,2,29,4,2,2,0,0,0,0
+"weak_dynamics",4,500,1,"EBIC + t-test screen",0,0,0,32,4,2,0,2,0,0,0
+"weak_dynamics",4,500,1,"EBIC, arrows from contemporaneous graph only",0,0,2,29,4,0,0,4,0,0,0
+"weak_dynamics",4,500,1,"residual search, EBIC",0,0,NA,NA,4,0,0,4,0,0,0
+"weak_dynamics",4,500,2,"BIC",1,0,3,24,4,3,1,0,0,0,0
+"weak_dynamics",4,500,2,"EBIC",0,0,2,26,4,3,1,0,0,0,0
+"weak_dynamics",4,500,2,"EBIC + t-test screen",0,0,0,28,4,3,1,0,0,0,0
+"weak_dynamics",4,500,2,"EBIC, arrows from contemporaneous graph only",0,0,2,26,4,0,0,4,0,0,0
+"weak_dynamics",4,500,2,"residual search, EBIC",0,0,NA,NA,4,0,0,4,0,0,0
+"weak_dynamics",4,500,3,"BIC",1,0,5,23,4,2,2,0,0,0,0
+"weak_dynamics",4,500,3,"EBIC",1,0,2,27,4,2,2,0,0,0,0
+"weak_dynamics",4,500,3,"EBIC + t-test screen",0,0,2,28,4,3,1,0,0,0,0
+"weak_dynamics",4,500,3,"EBIC, arrows from contemporaneous graph only",1,0,2,27,4,0,0,4,0,0,0
+"weak_dynamics",4,500,3,"residual search, EBIC",0,0,NA,NA,4,0,0,4,0,0,0
+"weak_dynamics",4,500,4,"BIC",0,0,5,27,4,3,1,0,0,0,0
+"weak_dynamics",4,500,4,"EBIC",0,0,2,31,4,3,1,0,0,0,0
+"weak_dynamics",4,500,4,"EBIC + t-test screen",0,0,3,32,4,3,1,0,0,0,0
+"weak_dynamics",4,500,4,"EBIC, arrows from contemporaneous graph only",0,0,2,31,4,0,0,4,0,0,0
+"weak_dynamics",4,500,4,"residual search, EBIC",0,0,NA,NA,4,0,0,4,0,0,0
+"weak_dynamics",4,500,5,"BIC",0,0,7,19,4,3,1,0,0,0,0
+"weak_dynamics",4,500,5,"EBIC",0,0,3,26,4,3,1,0,0,0,0
+"weak_dynamics",4,500,5,"EBIC + t-test screen",0,0,3,26,4,4,0,0,0,0,0
+"weak_dynamics",4,500,5,"EBIC, arrows from contemporaneous graph only",0,0,3,26,4,0,0,4,0,0,0
+"weak_dynamics",4,500,5,"residual search, EBIC",0,0,NA,NA,4,0,0,4,0,0,0
+"weak_dynamics",4,2000,1,"BIC",0,0,2,12,4,3,1,0,0,0,0
+"weak_dynamics",4,2000,1,"EBIC",0,0,0,15,4,3,1,0,0,0,0
+"weak_dynamics",4,2000,1,"EBIC + t-test screen",0,0,2,17,4,3,1,0,0,0,0
+"weak_dynamics",4,2000,1,"EBIC, arrows from contemporaneous graph only",0,0,0,15,4,0,0,4,0,0,0
+"weak_dynamics",4,2000,1,"residual search, EBIC",0,0,NA,NA,4,0,0,4,0,0,0
+"weak_dynamics",4,2000,2,"BIC",0,0,0,13,4,3,1,0,0,0,0
+"weak_dynamics",4,2000,2,"EBIC",0,0,0,16,4,3,1,0,0,0,0
+"weak_dynamics",4,2000,2,"EBIC + t-test screen",0,0,0,18,4,3,1,0,0,0,0
+"weak_dynamics",4,2000,2,"EBIC, arrows from contemporaneous graph only",0,0,0,16,4,0,0,4,0,0,0
+"weak_dynamics",4,2000,2,"residual search, EBIC",0,0,NA,NA,4,0,0,4,0,0,0
+"weak_dynamics",4,2000,3,"BIC",0,0,1,13,4,3,1,0,0,0,0
+"weak_dynamics",4,2000,3,"EBIC",0,0,0,17,4,3,1,0,0,0,0
+"weak_dynamics",4,2000,3,"EBIC + t-test screen",0,0,1,19,4,3,1,0,0,0,0
+"weak_dynamics",4,2000,3,"EBIC, arrows from contemporaneous graph only",0,0,0,17,4,0,0,4,0,0,0
+"weak_dynamics",4,2000,3,"residual search, EBIC",0,0,NA,NA,4,0,0,4,0,0,0
+"weak_dynamics",4,2000,4,"BIC",0,0,2,15,4,3,1,0,0,0,0
+"weak_dynamics",4,2000,4,"EBIC",0,0,0,16,4,3,1,0,0,0,0
+"weak_dynamics",4,2000,4,"EBIC + t-test screen",0,0,2,18,4,2,2,0,0,0,0
+"weak_dynamics",4,2000,4,"EBIC, arrows from contemporaneous graph only",0,0,0,16,4,0,0,4,0,0,0
+"weak_dynamics",4,2000,4,"residual search, EBIC",0,0,NA,NA,4,0,0,4,0,0,0
+"weak_dynamics",4,2000,5,"BIC",1,0,3,14,4,4,0,0,0,0,0
+"weak_dynamics",4,2000,5,"EBIC",0,0,2,17,4,3,1,0,0,0,0
+"weak_dynamics",4,2000,5,"EBIC + t-test screen",0,0,2,17,4,3,1,0,0,0,0
+"weak_dynamics",4,2000,5,"EBIC, arrows from contemporaneous graph only",0,0,2,17,4,0,0,4,0,0,0
+"weak_dynamics",4,2000,5,"residual search, EBIC",0,0,NA,NA,4,0,0,4,0,0,0
+"weak_dynamics",5,500,1,"BIC",0,0,3,26,7,6,1,0,0,0,0
+"weak_dynamics",5,500,1,"EBIC",0,0,2,29,7,6,1,0,0,0,0
+"weak_dynamics",5,500,1,"EBIC + t-test screen",0,0,2,29,7,6,1,0,0,0,0
+"weak_dynamics",5,500,1,"EBIC, arrows from contemporaneous graph only",0,0,2,29,7,5,0,2,0,0,0
+"weak_dynamics",5,500,1,"residual search, EBIC",0,0,NA,NA,7,5,0,2,0,0,0
+"weak_dynamics",5,500,2,"BIC",2,0,4,23,7,6,1,0,0,0,0
+"weak_dynamics",5,500,2,"EBIC",0,0,1,28,7,7,0,0,0,0,0
+"weak_dynamics",5,500,2,"EBIC + t-test screen",1,0,1,30,7,5,2,0,0,0,0
+"weak_dynamics",5,500,2,"EBIC, arrows from contemporaneous graph only",0,0,1,28,7,5,0,2,0,0,0
+"weak_dynamics",5,500,2,"residual search, EBIC",0,0,NA,NA,7,5,0,2,0,0,0
+"weak_dynamics",5,500,3,"BIC",1,0,4,21,7,6,1,0,0,0,0
+"weak_dynamics",5,500,3,"EBIC",0,0,2,24,7,6,1,0,0,0,0
+"weak_dynamics",5,500,3,"EBIC + t-test screen",0,0,2,27,7,6,1,0,0,0,0
+"weak_dynamics",5,500,3,"EBIC, arrows from contemporaneous graph only",0,0,2,24,7,5,0,2,0,0,0
+"weak_dynamics",5,500,3,"residual search, EBIC",0,0,NA,NA,7,5,0,2,0,0,0
+"weak_dynamics",5,500,4,"BIC",0,0,2,21,7,7,0,0,0,0,0
+"weak_dynamics",5,500,4,"EBIC",0,0,1,29,7,6,1,0,0,0,0
+"weak_dynamics",5,500,4,"EBIC + t-test screen",0,0,2,30,7,6,1,0,0,0,0
+"weak_dynamics",5,500,4,"EBIC, arrows from contemporaneous graph only",0,0,1,29,7,5,0,2,0,0,0
+"weak_dynamics",5,500,4,"residual search, EBIC",0,0,NA,NA,7,5,0,2,0,0,0
+"weak_dynamics",5,500,5,"BIC",1,0,2,25,7,7,0,0,0,0,0
+"weak_dynamics",5,500,5,"EBIC",1,0,0,25,7,7,0,0,0,0,0
+"weak_dynamics",5,500,5,"EBIC + t-test screen",0,0,0,27,7,7,0,0,0,0,0
+"weak_dynamics",5,500,5,"EBIC, arrows from contemporaneous graph only",1,0,0,25,7,5,0,2,0,0,0
+"weak_dynamics",5,500,5,"residual search, EBIC",1,0,NA,NA,7,5,1,1,0,0,0
+"weak_dynamics",5,2000,1,"BIC",0,0,3,5,7,7,0,0,0,0,0
+"weak_dynamics",5,2000,1,"EBIC",0,0,1,10,7,7,0,0,0,0,0
+"weak_dynamics",5,2000,1,"EBIC + t-test screen",0,0,1,12,7,7,0,0,0,0,0
+"weak_dynamics",5,2000,1,"EBIC, arrows from contemporaneous graph only",0,0,1,10,7,5,0,2,0,0,0
+"weak_dynamics",5,2000,1,"residual search, EBIC",0,0,NA,NA,7,5,0,2,0,0,0
+"weak_dynamics",5,2000,2,"BIC",0,0,1,10,7,7,0,0,0,0,0
+"weak_dynamics",5,2000,2,"EBIC",0,0,0,12,7,7,0,0,0,0,0
+"weak_dynamics",5,2000,2,"EBIC + t-test screen",0,0,0,15,7,7,0,0,0,0,0
+"weak_dynamics",5,2000,2,"EBIC, arrows from contemporaneous graph only",0,0,0,12,7,5,0,2,0,0,0
+"weak_dynamics",5,2000,2,"residual search, EBIC",0,0,NA,NA,7,5,0,2,0,0,0
+"weak_dynamics",5,2000,3,"BIC",0,0,0,6,7,7,0,0,0,0,0
+"weak_dynamics",5,2000,3,"EBIC",0,0,0,12,7,7,0,0,0,0,0
+"weak_dynamics",5,2000,3,"EBIC + t-test screen",0,0,0,12,7,7,0,0,0,0,0
+"weak_dynamics",5,2000,3,"EBIC, arrows from contemporaneous graph only",0,0,0,12,7,5,0,2,0,0,0
+"weak_dynamics",5,2000,3,"residual search, EBIC",0,0,NA,NA,7,5,0,2,0,0,0
+"weak_dynamics",5,2000,4,"BIC",0,0,2,8,7,6,1,0,0,0,0
+"weak_dynamics",5,2000,4,"EBIC",0,0,2,13,7,6,1,0,0,0,0
+"weak_dynamics",5,2000,4,"EBIC + t-test screen",0,0,4,15,7,6,1,0,0,0,0
+"weak_dynamics",5,2000,4,"EBIC, arrows from contemporaneous graph only",0,0,2,13,7,5,0,2,0,0,0
+"weak_dynamics",5,2000,4,"residual search, EBIC",0,0,NA,NA,7,5,0,2,0,0,0
+"weak_dynamics",5,2000,5,"BIC",0,0,3,9,7,7,0,0,0,0,0
+"weak_dynamics",5,2000,5,"EBIC",0,0,0,11,7,7,0,0,0,0,0
+"weak_dynamics",5,2000,5,"EBIC + t-test screen",0,0,0,14,7,7,0,0,0,0,0
+"weak_dynamics",5,2000,5,"EBIC, arrows from contemporaneous graph only",0,0,0,11,7,5,0,2,0,0,0
+"weak_dynamics",5,2000,5,"residual search, EBIC",0,0,NA,NA,7,5,0,2,0,0,0
+"weak_dynamics",6,500,1,"BIC",1,0,7,29,9,6,3,0,0,0,0
+"weak_dynamics",6,500,1,"EBIC",1,1,3,33,9,5,3,0,1,0,0
+"weak_dynamics",6,500,1,"EBIC + t-test screen",0,0,2,34,9,7,2,0,0,0,0
+"weak_dynamics",6,500,1,"EBIC, arrows from contemporaneous graph only",1,1,3,33,9,3,2,3,1,0,0
+"weak_dynamics",6,500,1,"residual search, EBIC",0,1,NA,NA,9,5,2,1,1,0,0
+"weak_dynamics",6,500,2,"BIC",2,1,3,24,9,4,4,0,1,0,0
+"weak_dynamics",6,500,2,"EBIC",2,1,1,31,9,2,6,0,1,0,0
+"weak_dynamics",6,500,2,"EBIC + t-test screen",0,0,1,30,9,7,2,0,0,0,0
+"weak_dynamics",6,500,2,"EBIC, arrows from contemporaneous graph only",2,1,1,31,9,0,4,4,1,0,0
+"weak_dynamics",6,500,2,"residual search, EBIC",0,0,NA,NA,9,6,3,0,0,0,0
+"weak_dynamics",6,500,3,"BIC",1,0,1,26,9,6,3,0,0,0,0
+"weak_dynamics",6,500,3,"EBIC",0,0,1,31,9,7,2,0,0,0,0
+"weak_dynamics",6,500,3,"EBIC + t-test screen",0,0,0,31,9,7,2,0,0,0,0
+"weak_dynamics",6,500,3,"EBIC, arrows from contemporaneous graph only",0,0,1,31,9,2,0,7,0,0,0
+"weak_dynamics",6,500,3,"residual search, EBIC",1,1,NA,NA,9,6,1,1,1,0,0
+"weak_dynamics",6,500,4,"BIC",0,0,5,29,9,7,2,0,0,0,0
+"weak_dynamics",6,500,4,"EBIC",0,0,2,32,9,7,2,0,0,0,0
+"weak_dynamics",6,500,4,"EBIC + t-test screen",0,0,1,31,9,7,2,0,0,0,0
+"weak_dynamics",6,500,4,"EBIC, arrows from contemporaneous graph only",0,0,2,32,9,2,0,7,0,0,0
+"weak_dynamics",6,500,4,"residual search, EBIC",0,1,NA,NA,9,5,2,1,1,0,0
+"weak_dynamics",6,500,5,"BIC",1,0,3,29,9,5,4,0,0,0,0
+"weak_dynamics",6,500,5,"EBIC",0,0,1,35,9,8,1,0,0,0,0
+"weak_dynamics",6,500,5,"EBIC + t-test screen",0,0,0,35,9,7,2,0,0,0,0
+"weak_dynamics",6,500,5,"EBIC, arrows from contemporaneous graph only",0,0,1,35,9,2,0,7,0,0,0
+"weak_dynamics",6,500,5,"residual search, EBIC",0,0,NA,NA,9,6,3,0,0,0,0
+"weak_dynamics",6,2000,1,"BIC",0,0,3,17,9,9,0,0,0,0,0
+"weak_dynamics",6,2000,1,"EBIC",0,0,2,18,9,9,0,0,0,0,0
+"weak_dynamics",6,2000,1,"EBIC + t-test screen",0,0,2,18,9,9,0,0,0,0,0
+"weak_dynamics",6,2000,1,"EBIC, arrows from contemporaneous graph only",0,0,2,18,9,2,0,7,0,0,0
+"weak_dynamics",6,2000,1,"residual search, EBIC",0,0,NA,NA,9,6,3,0,0,0,0
+"weak_dynamics",6,2000,2,"BIC",1,1,5,14,9,5,3,0,1,0,0
+"weak_dynamics",6,2000,2,"EBIC",1,1,2,18,9,5,3,0,1,0,0
+"weak_dynamics",6,2000,2,"EBIC + t-test screen",0,0,0,15,9,8,1,0,0,0,0
+"weak_dynamics",6,2000,2,"EBIC, arrows from contemporaneous graph only",1,1,2,18,9,3,3,2,1,0,0
+"weak_dynamics",6,2000,2,"residual search, EBIC",1,1,NA,NA,9,3,3,2,1,0,0
+"weak_dynamics",6,2000,3,"BIC",0,0,0,10,9,8,1,0,0,0,0
+"weak_dynamics",6,2000,3,"EBIC",0,0,0,18,9,8,1,0,0,0,0
+"weak_dynamics",6,2000,3,"EBIC + t-test screen",0,0,0,18,9,9,0,0,0,0,0
+"weak_dynamics",6,2000,3,"EBIC, arrows from contemporaneous graph only",0,0,0,18,9,2,0,7,0,0,0
+"weak_dynamics",6,2000,3,"residual search, EBIC",0,0,NA,NA,9,2,0,7,0,0,0
+"weak_dynamics",6,2000,4,"BIC",0,0,1,11,9,9,0,0,0,0,0
+"weak_dynamics",6,2000,4,"EBIC",0,0,0,13,9,9,0,0,0,0,0
+"weak_dynamics",6,2000,4,"EBIC + t-test screen",0,0,2,14,9,8,1,0,0,0,0
+"weak_dynamics",6,2000,4,"EBIC, arrows from contemporaneous graph only",0,0,0,13,9,2,0,7,0,0,0
+"weak_dynamics",6,2000,4,"residual search, EBIC",0,0,NA,NA,9,7,2,0,0,0,0
+"weak_dynamics",6,2000,5,"BIC",0,0,1,14,9,9,0,0,0,0,0
+"weak_dynamics",6,2000,5,"EBIC",0,0,0,18,9,9,0,0,0,0,0
+"weak_dynamics",6,2000,5,"EBIC + t-test screen",0,0,0,18,9,9,0,0,0,0,0
+"weak_dynamics",6,2000,5,"EBIC, arrows from contemporaneous graph only",0,0,0,18,9,2,0,7,0,0,0
+"weak_dynamics",6,2000,5,"residual search, EBIC",0,0,NA,NA,9,2,0,7,0,0,0
+"weak_dynamics",7,500,1,"BIC",0,1,3,26,10,7,2,0,1,0,0
+"weak_dynamics",7,500,1,"EBIC",0,1,2,28,10,7,2,0,1,0,0
+"weak_dynamics",7,500,1,"EBIC + t-test screen",0,1,1,28,10,7,2,0,1,0,0
+"weak_dynamics",7,500,1,"EBIC, arrows from contemporaneous graph only",0,1,2,28,10,2,1,6,1,0,0
+"weak_dynamics",7,500,1,"residual search, EBIC",0,2,NA,NA,10,5,3,0,2,0,0
+"weak_dynamics",7,500,2,"BIC",0,0,3,26,10,9,1,0,0,0,0
+"weak_dynamics",7,500,2,"EBIC",0,0,1,30,10,8,2,0,0,0,0
+"weak_dynamics",7,500,2,"EBIC + t-test screen",0,0,1,30,10,8,2,0,0,0,0
+"weak_dynamics",7,500,2,"EBIC, arrows from contemporaneous graph only",0,0,1,30,10,4,0,6,0,0,0
+"weak_dynamics",7,500,2,"residual search, EBIC",0,1,NA,NA,10,6,3,0,1,0,0
+"weak_dynamics",7,500,3,"BIC",1,1,4,21,10,5,4,0,1,0,0
+"weak_dynamics",7,500,3,"EBIC",0,2,2,27,10,3,5,0,2,0,0
+"weak_dynamics",7,500,3,"EBIC + t-test screen",0,1,2,27,10,5,4,0,1,0,0
+"weak_dynamics",7,500,3,"EBIC, arrows from contemporaneous graph only",0,2,2,27,10,2,5,1,2,0,0
+"weak_dynamics",7,500,3,"residual search, EBIC",0,1,NA,NA,10,6,3,0,1,0,0
+"weak_dynamics",7,500,4,"BIC",0,1,2,22,10,8,1,0,1,0,0
+"weak_dynamics",7,500,4,"EBIC",0,1,0,30,10,6,3,0,1,0,0
+"weak_dynamics",7,500,4,"EBIC + t-test screen",0,1,0,30,10,6,3,0,1,0,0
+"weak_dynamics",7,500,4,"EBIC, arrows from contemporaneous graph only",0,1,0,30,10,4,0,5,1,0,0
+"weak_dynamics",7,500,4,"residual search, EBIC",0,2,NA,NA,10,6,2,0,2,0,0
+"weak_dynamics",7,500,5,"BIC",0,0,2,21,10,10,0,0,0,0,0
+"weak_dynamics",7,500,5,"EBIC",0,0,0,24,10,10,0,0,0,0,0
+"weak_dynamics",7,500,5,"EBIC + t-test screen",0,0,0,26,10,10,0,0,0,0,0
+"weak_dynamics",7,500,5,"EBIC, arrows from contemporaneous graph only",0,0,0,24,10,4,0,6,0,0,0
+"weak_dynamics",7,500,5,"residual search, EBIC",0,1,NA,NA,10,6,3,0,1,0,0
+"weak_dynamics",7,2000,1,"BIC",0,0,1,11,10,10,0,0,0,0,0
+"weak_dynamics",7,2000,1,"EBIC",0,0,0,13,10,10,0,0,0,0,0
+"weak_dynamics",7,2000,1,"EBIC + t-test screen",0,0,0,13,10,10,0,0,0,0,0
+"weak_dynamics",7,2000,1,"EBIC, arrows from contemporaneous graph only",0,0,0,13,10,4,0,6,0,0,0
+"weak_dynamics",7,2000,1,"residual search, EBIC",0,1,NA,NA,10,6,3,0,1,0,0
+"weak_dynamics",7,2000,2,"BIC",0,0,1,9,10,10,0,0,0,0,0
+"weak_dynamics",7,2000,2,"EBIC",0,0,0,14,10,10,0,0,0,0,0
+"weak_dynamics",7,2000,2,"EBIC + t-test screen",0,0,0,14,10,10,0,0,0,0,0
+"weak_dynamics",7,2000,2,"EBIC, arrows from contemporaneous graph only",0,0,0,14,10,4,0,6,0,0,0
+"weak_dynamics",7,2000,2,"residual search, EBIC",0,1,NA,NA,10,6,3,0,1,0,0
+"weak_dynamics",7,2000,3,"BIC",0,0,0,7,10,10,0,0,0,0,0
+"weak_dynamics",7,2000,3,"EBIC",0,0,0,14,10,10,0,0,0,0,0
+"weak_dynamics",7,2000,3,"EBIC + t-test screen",0,0,0,14,10,10,0,0,0,0,0
+"weak_dynamics",7,2000,3,"EBIC, arrows from contemporaneous graph only",0,0,0,14,10,4,0,6,0,0,0
+"weak_dynamics",7,2000,3,"residual search, EBIC",0,1,NA,NA,10,6,3,0,1,0,0
+"weak_dynamics",7,2000,4,"BIC",0,0,1,12,10,10,0,0,0,0,0
+"weak_dynamics",7,2000,4,"EBIC",0,0,0,14,10,10,0,0,0,0,0
+"weak_dynamics",7,2000,4,"EBIC + t-test screen",0,0,0,15,10,10,0,0,0,0,0
+"weak_dynamics",7,2000,4,"EBIC, arrows from contemporaneous graph only",0,0,0,14,10,4,0,6,0,0,0
+"weak_dynamics",7,2000,4,"residual search, EBIC",0,0,NA,NA,10,5,2,3,0,0,0
+"weak_dynamics",7,2000,5,"BIC",0,0,1,12,10,10,0,0,0,0,0
+"weak_dynamics",7,2000,5,"EBIC",0,0,0,15,10,10,0,0,0,0,0
+"weak_dynamics",7,2000,5,"EBIC + t-test screen",0,0,0,17,10,10,0,0,0,0,0
+"weak_dynamics",7,2000,5,"EBIC, arrows from contemporaneous graph only",0,0,0,15,10,4,0,6,0,0,0
+"weak_dynamics",7,2000,5,"residual search, EBIC",0,1,NA,NA,10,6,3,0,1,0,0
+"weak_dynamics",8,500,1,"BIC",0,0,3,26,8,5,3,0,0,0,0
+"weak_dynamics",8,500,1,"EBIC",0,0,0,28,8,5,3,0,0,0,0
+"weak_dynamics",8,500,1,"EBIC + t-test screen",1,1,0,31,8,5,2,0,1,0,0
+"weak_dynamics",8,500,1,"EBIC, arrows from contemporaneous graph only",0,0,0,28,8,0,0,8,0,0,0
+"weak_dynamics",8,500,1,"residual search, EBIC",1,1,NA,NA,8,2,4,1,1,0,0
+"weak_dynamics",8,500,2,"BIC",1,1,5,25,8,3,4,0,1,0,0
+"weak_dynamics",8,500,2,"EBIC",0,1,3,32,8,4,3,0,1,0,0
+"weak_dynamics",8,500,2,"EBIC + t-test screen",0,1,2,32,8,3,3,1,1,0,0
+"weak_dynamics",8,500,2,"EBIC, arrows from contemporaneous graph only",0,1,3,32,8,1,1,5,1,0,0
+"weak_dynamics",8,500,2,"residual search, EBIC",0,2,NA,NA,8,2,3,1,2,0,0
+"weak_dynamics",8,500,3,"BIC",1,1,2,24,8,6,1,0,1,0,0
+"weak_dynamics",8,500,3,"EBIC",1,1,2,30,8,6,1,0,1,0,0
+"weak_dynamics",8,500,3,"EBIC + t-test screen",1,1,2,31,8,6,1,0,1,0,0
+"weak_dynamics",8,500,3,"EBIC, arrows from contemporaneous graph only",1,1,2,30,8,0,0,7,1,0,0
+"weak_dynamics",8,500,3,"residual search, EBIC",0,1,NA,NA,8,1,3,3,1,0,0
+"weak_dynamics",8,500,4,"BIC",0,1,4,26,8,4,3,0,1,0,0
+"weak_dynamics",8,500,4,"EBIC",0,1,1,31,8,5,2,0,1,0,0
+"weak_dynamics",8,500,4,"EBIC + t-test screen",0,1,0,31,8,5,2,0,1,0,0
+"weak_dynamics",8,500,4,"EBIC, arrows from contemporaneous graph only",0,1,1,31,8,1,1,5,1,0,0
+"weak_dynamics",8,500,4,"residual search, EBIC",0,2,NA,NA,8,2,3,1,2,0,0
+"weak_dynamics",8,500,5,"BIC",0,0,4,29,8,5,3,0,0,0,0
+"weak_dynamics",8,500,5,"EBIC",0,0,3,31,8,5,3,0,0,0,0
+"weak_dynamics",8,500,5,"EBIC + t-test screen",0,1,1,31,8,3,4,0,1,0,0
+"weak_dynamics",8,500,5,"EBIC, arrows from contemporaneous graph only",0,0,3,31,8,0,0,8,0,0,0
+"weak_dynamics",8,500,5,"residual search, EBIC",1,2,NA,NA,8,3,3,0,2,0,0
+"weak_dynamics",8,2000,1,"BIC",2,1,8,20,8,4,3,0,1,0,0
+"weak_dynamics",8,2000,1,"EBIC",1,1,6,22,8,5,2,0,1,0,0
+"weak_dynamics",8,2000,1,"EBIC + t-test screen",0,1,1,23,8,4,3,0,1,0,0
+"weak_dynamics",8,2000,1,"EBIC, arrows from contemporaneous graph only",1,1,6,22,8,0,0,7,1,0,0
+"weak_dynamics",8,2000,1,"residual search, EBIC",1,1,NA,NA,8,1,3,3,1,0,0
+"weak_dynamics",8,2000,2,"BIC",0,0,0,12,8,8,0,0,0,0,0
+"weak_dynamics",8,2000,2,"EBIC",1,1,1,18,8,6,1,0,1,0,0
+"weak_dynamics",8,2000,2,"EBIC + t-test screen",0,1,1,19,8,5,2,0,1,0,0
+"weak_dynamics",8,2000,2,"EBIC, arrows from contemporaneous graph only",1,1,1,18,8,0,0,7,1,0,0
+"weak_dynamics",8,2000,2,"residual search, EBIC",1,1,NA,NA,8,0,0,7,1,0,0
+"weak_dynamics",8,2000,3,"BIC",1,1,3,20,8,6,1,0,1,0,0
+"weak_dynamics",8,2000,3,"EBIC",1,1,2,21,8,6,1,0,1,0,0
+"weak_dynamics",8,2000,3,"EBIC + t-test screen",0,1,1,19,8,5,2,0,1,0,0
+"weak_dynamics",8,2000,3,"EBIC, arrows from contemporaneous graph only",1,1,2,21,8,0,0,7,1,0,0
+"weak_dynamics",8,2000,3,"residual search, EBIC",0,0,NA,NA,8,0,0,8,0,0,0
+"weak_dynamics",8,2000,4,"BIC",1,1,5,17,8,6,1,0,1,0,0
+"weak_dynamics",8,2000,4,"EBIC",1,1,3,20,8,6,1,0,1,0,0
+"weak_dynamics",8,2000,4,"EBIC + t-test screen",1,1,2,22,8,5,2,0,1,0,0
+"weak_dynamics",8,2000,4,"EBIC, arrows from contemporaneous graph only",1,1,3,20,8,0,0,7,1,0,0
+"weak_dynamics",8,2000,4,"residual search, EBIC",1,1,NA,NA,8,2,4,1,1,0,0
+"weak_dynamics",8,2000,5,"BIC",1,0,2,15,8,8,0,0,0,0,0
+"weak_dynamics",8,2000,5,"EBIC",1,1,3,23,8,5,2,0,1,0,0
+"weak_dynamics",8,2000,5,"EBIC + t-test screen",0,1,3,21,8,5,2,0,1,0,0
+"weak_dynamics",8,2000,5,"EBIC, arrows from contemporaneous graph only",1,1,3,23,8,0,0,7,1,0,0
+"weak_dynamics",8,2000,5,"residual search, EBIC",1,0,NA,NA,8,4,0,4,0,0,0
+"weak_dynamics",9,500,1,"BIC",0,0,3,25,7,5,2,0,0,0,0
+"weak_dynamics",9,500,1,"EBIC",0,0,2,28,7,5,2,0,0,0,0
+"weak_dynamics",9,500,1,"EBIC + t-test screen",0,0,0,29,7,5,2,0,0,0,0
+"weak_dynamics",9,500,1,"EBIC, arrows from contemporaneous graph only",0,0,2,28,7,2,0,5,0,0,0
+"weak_dynamics",9,500,1,"residual search, EBIC",0,0,NA,NA,7,2,0,5,0,0,0
+"weak_dynamics",9,500,2,"BIC",0,0,4,20,7,5,2,0,0,0,0
+"weak_dynamics",9,500,2,"EBIC",0,0,1,25,7,4,3,0,0,0,0
+"weak_dynamics",9,500,2,"EBIC + t-test screen",0,0,1,28,7,4,3,0,0,0,0
+"weak_dynamics",9,500,2,"EBIC, arrows from contemporaneous graph only",0,0,1,25,7,2,0,5,0,0,0
+"weak_dynamics",9,500,2,"residual search, EBIC",0,0,NA,NA,7,2,0,5,0,0,0
+"weak_dynamics",9,500,3,"BIC",0,0,2,26,7,5,2,0,0,0,0
+"weak_dynamics",9,500,3,"EBIC",0,0,1,27,7,5,2,0,0,0,0
+"weak_dynamics",9,500,3,"EBIC + t-test screen",0,0,1,31,7,5,2,0,0,0,0
+"weak_dynamics",9,500,3,"EBIC, arrows from contemporaneous graph only",0,0,1,27,7,2,0,5,0,0,0
+"weak_dynamics",9,500,3,"residual search, EBIC",0,0,NA,NA,7,2,0,5,0,0,0
+"weak_dynamics",9,500,4,"BIC",1,0,5,24,7,6,1,0,0,0,0
+"weak_dynamics",9,500,4,"EBIC",0,0,2,28,7,6,1,0,0,0,0
+"weak_dynamics",9,500,4,"EBIC + t-test screen",0,0,1,28,7,6,1,0,0,0,0
+"weak_dynamics",9,500,4,"EBIC, arrows from contemporaneous graph only",0,0,2,28,7,2,0,5,0,0,0
+"weak_dynamics",9,500,4,"residual search, EBIC",0,0,NA,NA,7,2,0,5,0,0,0
+"weak_dynamics",9,500,5,"BIC",0,0,6,21,7,5,2,0,0,0,0
+"weak_dynamics",9,500,5,"EBIC",0,0,1,24,7,7,0,0,0,0,0
+"weak_dynamics",9,500,5,"EBIC + t-test screen",0,0,2,27,7,5,2,0,0,0,0
+"weak_dynamics",9,500,5,"EBIC, arrows from contemporaneous graph only",0,0,1,24,7,2,0,5,0,0,0
+"weak_dynamics",9,500,5,"residual search, EBIC",0,0,NA,NA,7,2,0,5,0,0,0
+"weak_dynamics",9,2000,1,"BIC",0,0,0,14,7,7,0,0,0,0,0
+"weak_dynamics",9,2000,1,"EBIC",0,0,0,14,7,7,0,0,0,0,0
+"weak_dynamics",9,2000,1,"EBIC + t-test screen",0,0,0,18,7,7,0,0,0,0,0
+"weak_dynamics",9,2000,1,"EBIC, arrows from contemporaneous graph only",0,0,0,14,7,2,0,5,0,0,0
+"weak_dynamics",9,2000,1,"residual search, EBIC",0,0,NA,NA,7,2,0,5,0,0,0
+"weak_dynamics",9,2000,2,"BIC",0,0,4,11,7,7,0,0,0,0,0
+"weak_dynamics",9,2000,2,"EBIC",0,0,5,17,7,5,2,0,0,0,0
+"weak_dynamics",9,2000,2,"EBIC + t-test screen",0,0,4,21,7,4,3,0,0,0,0
+"weak_dynamics",9,2000,2,"EBIC, arrows from contemporaneous graph only",0,0,5,17,7,2,0,5,0,0,0
+"weak_dynamics",9,2000,2,"residual search, EBIC",0,0,NA,NA,7,2,0,5,0,0,0
+"weak_dynamics",9,2000,3,"BIC",1,0,3,14,7,6,1,0,0,0,0
+"weak_dynamics",9,2000,3,"EBIC",0,0,0,17,7,7,0,0,0,0,0
+"weak_dynamics",9,2000,3,"EBIC + t-test screen",0,0,0,19,7,7,0,0,0,0,0
+"weak_dynamics",9,2000,3,"EBIC, arrows from contemporaneous graph only",0,0,0,17,7,2,0,5,0,0,0
+"weak_dynamics",9,2000,3,"residual search, EBIC",0,0,NA,NA,7,2,0,5,0,0,0
+"weak_dynamics",9,2000,4,"BIC",0,0,0,13,7,7,0,0,0,0,0
+"weak_dynamics",9,2000,4,"EBIC",0,0,0,16,7,7,0,0,0,0,0
+"weak_dynamics",9,2000,4,"EBIC + t-test screen",0,0,0,16,7,7,0,0,0,0,0
+"weak_dynamics",9,2000,4,"EBIC, arrows from contemporaneous graph only",0,0,0,16,7,2,0,5,0,0,0
+"weak_dynamics",9,2000,4,"residual search, EBIC",0,0,NA,NA,7,2,0,5,0,0,0
+"weak_dynamics",9,2000,5,"BIC",0,0,4,17,7,5,2,0,0,0,0
+"weak_dynamics",9,2000,5,"EBIC",0,0,2,19,7,5,2,0,0,0,0
+"weak_dynamics",9,2000,5,"EBIC + t-test screen",1,0,1,21,7,5,2,0,0,0,0
+"weak_dynamics",9,2000,5,"EBIC, arrows from contemporaneous graph only",0,0,2,19,7,2,0,5,0,0,0
+"weak_dynamics",9,2000,5,"residual search, EBIC",0,0,NA,NA,7,2,0,5,0,0,0
+"weak_dynamics",10,500,1,"BIC",0,1,7,25,8,5,2,0,1,0,0
+"weak_dynamics",10,500,1,"EBIC",0,1,3,26,8,6,1,0,1,0,0
+"weak_dynamics",10,500,1,"EBIC + t-test screen",0,1,3,27,8,6,1,0,1,0,0
+"weak_dynamics",10,500,1,"EBIC, arrows from contemporaneous graph only",0,1,3,26,8,2,0,5,1,0,0
+"weak_dynamics",10,500,1,"residual search, EBIC",0,1,NA,NA,8,2,0,5,1,0,0
+"weak_dynamics",10,500,2,"BIC",3,1,4,25,8,4,3,0,1,0,0
+"weak_dynamics",10,500,2,"EBIC",0,0,3,30,8,6,2,0,0,0,0
+"weak_dynamics",10,500,2,"EBIC + t-test screen",0,0,2,30,8,6,2,0,0,0,0
+"weak_dynamics",10,500,2,"EBIC, arrows from contemporaneous graph only",0,0,3,30,8,2,0,6,0,0,0
+"weak_dynamics",10,500,2,"residual search, EBIC",0,0,NA,NA,8,2,0,6,0,0,0
+"weak_dynamics",10,500,3,"BIC",0,0,4,19,8,8,0,0,0,0,0
+"weak_dynamics",10,500,3,"EBIC",0,1,1,23,8,6,1,0,1,0,0
+"weak_dynamics",10,500,3,"EBIC + t-test screen",0,1,0,26,8,6,1,0,1,0,0
+"weak_dynamics",10,500,3,"EBIC, arrows from contemporaneous graph only",0,1,1,23,8,2,0,5,1,0,0
+"weak_dynamics",10,500,3,"residual search, EBIC",0,1,NA,NA,8,2,0,5,1,0,0
+"weak_dynamics",10,500,4,"BIC",3,1,4,23,8,3,4,0,1,0,0
+"weak_dynamics",10,500,4,"EBIC",0,1,0,28,8,5,2,0,1,0,0
+"weak_dynamics",10,500,4,"EBIC + t-test screen",0,1,0,28,8,5,2,0,1,0,0
+"weak_dynamics",10,500,4,"EBIC, arrows from contemporaneous graph only",0,1,0,28,8,2,0,5,1,0,0
+"weak_dynamics",10,500,4,"residual search, EBIC",0,1,NA,NA,8,2,0,5,1,0,0
+"weak_dynamics",10,500,5,"BIC",0,1,3,25,8,6,1,0,1,0,0
+"weak_dynamics",10,500,5,"EBIC",0,1,2,26,8,6,1,0,1,0,0
+"weak_dynamics",10,500,5,"EBIC + t-test screen",0,1,1,28,8,5,2,0,1,0,0
+"weak_dynamics",10,500,5,"EBIC, arrows from contemporaneous graph only",0,1,2,26,8,2,0,5,1,0,0
+"weak_dynamics",10,500,5,"residual search, EBIC",0,1,NA,NA,8,2,0,5,1,0,0
+"weak_dynamics",10,2000,1,"BIC",0,0,2,8,8,8,0,0,0,0,0
+"weak_dynamics",10,2000,1,"EBIC",0,1,3,14,8,6,1,0,1,0,0
+"weak_dynamics",10,2000,1,"EBIC + t-test screen",0,1,3,17,8,6,1,0,1,0,0
+"weak_dynamics",10,2000,1,"EBIC, arrows from contemporaneous graph only",0,1,3,14,8,2,0,5,1,0,0
+"weak_dynamics",10,2000,1,"residual search, EBIC",0,1,NA,NA,8,2,0,5,1,0,0
+"weak_dynamics",10,2000,2,"BIC",0,1,3,10,8,6,1,0,1,0,0
+"weak_dynamics",10,2000,2,"EBIC",0,1,3,15,8,6,1,0,1,0,0
+"weak_dynamics",10,2000,2,"EBIC + t-test screen",0,1,2,14,8,6,1,0,1,0,0
+"weak_dynamics",10,2000,2,"EBIC, arrows from contemporaneous graph only",0,1,3,15,8,2,0,5,1,0,0
+"weak_dynamics",10,2000,2,"residual search, EBIC",0,1,NA,NA,8,2,0,5,1,0,0
+"weak_dynamics",10,2000,3,"BIC",0,0,3,9,8,8,0,0,0,0,0
+"weak_dynamics",10,2000,3,"EBIC",0,0,0,10,8,8,0,0,0,0,0
+"weak_dynamics",10,2000,3,"EBIC + t-test screen",2,1,2,18,8,4,3,0,1,0,0
+"weak_dynamics",10,2000,3,"EBIC, arrows from contemporaneous graph only",0,0,0,10,8,2,0,6,0,0,0
+"weak_dynamics",10,2000,3,"residual search, EBIC",0,1,NA,NA,8,2,0,5,1,0,0
+"weak_dynamics",10,2000,4,"BIC",0,0,1,7,8,8,0,0,0,0,0
+"weak_dynamics",10,2000,4,"EBIC",0,0,0,12,8,8,0,0,0,0,0
+"weak_dynamics",10,2000,4,"EBIC + t-test screen",0,1,1,16,8,5,2,0,1,0,0
+"weak_dynamics",10,2000,4,"EBIC, arrows from contemporaneous graph only",0,0,0,12,8,2,0,6,0,0,0
+"weak_dynamics",10,2000,4,"residual search, EBIC",0,1,NA,NA,8,2,0,5,1,0,0
+"weak_dynamics",10,2000,5,"BIC",0,0,2,7,8,8,0,0,0,0,0
+"weak_dynamics",10,2000,5,"EBIC",0,0,0,12,8,8,0,0,0,0,0
+"weak_dynamics",10,2000,5,"EBIC + t-test screen",0,1,2,15,8,6,1,0,1,0,0
+"weak_dynamics",10,2000,5,"EBIC, arrows from contemporaneous graph only",0,0,0,12,8,2,0,6,0,0,0
+"weak_dynamics",10,2000,5,"residual search, EBIC",0,1,NA,NA,8,2,0,5,1,0,0
+"weak_dynamics",11,500,1,"BIC",1,0,2,24,6,6,0,0,0,0,0
+"weak_dynamics",11,500,1,"EBIC",0,1,2,25,6,5,0,0,1,0,0
+"weak_dynamics",11,500,1,"EBIC + t-test screen",0,1,0,31,6,3,2,0,1,0,0
+"weak_dynamics",11,500,1,"EBIC, arrows from contemporaneous graph only",0,1,2,25,6,0,0,5,1,0,0
+"weak_dynamics",11,500,1,"residual search, EBIC",1,1,NA,NA,6,0,0,5,1,0,0
+"weak_dynamics",11,500,2,"BIC",0,0,5,23,6,4,2,0,0,0,0
+"weak_dynamics",11,500,2,"EBIC",0,0,2,24,6,6,0,0,0,0,0
+"weak_dynamics",11,500,2,"EBIC + t-test screen",0,0,1,28,6,6,0,0,0,0,0
+"weak_dynamics",11,500,2,"EBIC, arrows from contemporaneous graph only",0,0,2,24,6,0,0,6,0,0,0
+"weak_dynamics",11,500,2,"residual search, EBIC",0,0,NA,NA,6,0,0,6,0,0,0
+"weak_dynamics",11,500,3,"BIC",1,0,5,20,6,3,3,0,0,0,0
+"weak_dynamics",11,500,3,"EBIC",1,0,1,27,6,3,3,0,0,0,0
+"weak_dynamics",11,500,3,"EBIC + t-test screen",1,0,1,29,6,3,3,0,0,0,0
+"weak_dynamics",11,500,3,"EBIC, arrows from contemporaneous graph only",1,0,1,27,6,1,1,4,0,0,0
+"weak_dynamics",11,500,3,"residual search, EBIC",0,0,NA,NA,6,1,1,4,0,0,0
+"weak_dynamics",11,500,4,"BIC",0,0,3,24,6,2,4,0,0,0,0
+"weak_dynamics",11,500,4,"EBIC",0,1,2,28,6,2,3,0,1,0,0
+"weak_dynamics",11,500,4,"EBIC + t-test screen",0,1,1,28,6,3,2,0,1,0,0
+"weak_dynamics",11,500,4,"EBIC, arrows from contemporaneous graph only",0,1,2,28,6,0,0,5,1,0,0
+"weak_dynamics",11,500,4,"residual search, EBIC",0,0,NA,NA,6,3,2,1,0,0,0
+"weak_dynamics",11,500,5,"BIC",0,0,3,21,6,4,2,0,0,0,0
+"weak_dynamics",11,500,5,"EBIC",0,0,0,22,6,4,2,0,0,0,0
+"weak_dynamics",11,500,5,"EBIC + t-test screen",0,0,0,23,6,4,2,0,0,0,0
+"weak_dynamics",11,500,5,"EBIC, arrows from contemporaneous graph only",0,0,0,22,6,0,0,6,0,0,0
+"weak_dynamics",11,500,5,"residual search, EBIC",0,0,NA,NA,6,0,0,6,0,0,0
+"weak_dynamics",11,2000,1,"BIC",0,0,4,9,6,6,0,0,0,0,0
+"weak_dynamics",11,2000,1,"EBIC",0,0,1,14,6,5,1,0,0,0,0
+"weak_dynamics",11,2000,1,"EBIC + t-test screen",0,0,2,14,6,6,0,0,0,0,0
+"weak_dynamics",11,2000,1,"EBIC, arrows from contemporaneous graph only",0,0,1,14,6,0,0,6,0,0,0
+"weak_dynamics",11,2000,1,"residual search, EBIC",0,0,NA,NA,6,0,0,6,0,0,0
+"weak_dynamics",11,2000,2,"BIC",0,0,0,11,6,5,1,0,0,0,0
+"weak_dynamics",11,2000,2,"EBIC",0,0,1,18,6,4,2,0,0,0,0
+"weak_dynamics",11,2000,2,"EBIC + t-test screen",0,0,0,17,6,4,2,0,0,0,0
+"weak_dynamics",11,2000,2,"EBIC, arrows from contemporaneous graph only",0,0,1,18,6,0,0,6,0,0,0
+"weak_dynamics",11,2000,2,"residual search, EBIC",0,0,NA,NA,6,0,0,6,0,0,0
+"weak_dynamics",11,2000,3,"BIC",0,0,0,7,6,6,0,0,0,0,0
+"weak_dynamics",11,2000,3,"EBIC",0,0,0,11,6,6,0,0,0,0,0
+"weak_dynamics",11,2000,3,"EBIC + t-test screen",0,0,0,12,6,6,0,0,0,0,0
+"weak_dynamics",11,2000,3,"EBIC, arrows from contemporaneous graph only",0,0,0,11,6,0,0,6,0,0,0
+"weak_dynamics",11,2000,3,"residual search, EBIC",0,0,NA,NA,6,0,0,6,0,0,0
+"weak_dynamics",11,2000,4,"BIC",0,0,0,7,6,6,0,0,0,0,0
+"weak_dynamics",11,2000,4,"EBIC",0,0,0,9,6,6,0,0,0,0,0
+"weak_dynamics",11,2000,4,"EBIC + t-test screen",0,0,0,10,6,6,0,0,0,0,0
+"weak_dynamics",11,2000,4,"EBIC, arrows from contemporaneous graph only",0,0,0,9,6,0,0,6,0,0,0
+"weak_dynamics",11,2000,4,"residual search, EBIC",0,0,NA,NA,6,0,0,6,0,0,0
+"weak_dynamics",11,2000,5,"BIC",0,0,2,11,6,5,1,0,0,0,0
+"weak_dynamics",11,2000,5,"EBIC",0,0,2,17,6,4,2,0,0,0,0
+"weak_dynamics",11,2000,5,"EBIC + t-test screen",0,0,1,17,6,4,2,0,0,0,0
+"weak_dynamics",11,2000,5,"EBIC, arrows from contemporaneous graph only",0,0,2,17,6,0,0,6,0,0,0
+"weak_dynamics",11,2000,5,"residual search, EBIC",0,0,NA,NA,6,0,0,6,0,0,0
+"weak_dynamics",12,500,1,"BIC",1,0,3,25,9,8,1,0,0,0,0
+"weak_dynamics",12,500,1,"EBIC",0,0,0,28,9,8,1,0,0,0,0
+"weak_dynamics",12,500,1,"EBIC + t-test screen",0,0,0,30,9,5,4,0,0,0,0
+"weak_dynamics",12,500,1,"EBIC, arrows from contemporaneous graph only",0,0,0,28,9,5,1,3,0,0,0
+"weak_dynamics",12,500,1,"residual search, EBIC",1,0,NA,NA,9,3,0,6,0,0,0
+"weak_dynamics",12,500,2,"BIC",0,1,4,27,9,5,3,0,1,0,0
+"weak_dynamics",12,500,2,"EBIC",0,1,2,29,9,5,3,0,1,0,0
+"weak_dynamics",12,500,2,"EBIC + t-test screen",0,1,2,30,9,5,3,0,1,0,0
+"weak_dynamics",12,500,2,"EBIC, arrows from contemporaneous graph only",0,1,2,29,9,3,0,5,1,0,0
+"weak_dynamics",12,500,2,"residual search, EBIC",0,1,NA,NA,9,3,0,5,1,0,0
+"weak_dynamics",12,500,3,"BIC",0,1,7,26,9,5,3,0,1,0,0
+"weak_dynamics",12,500,3,"EBIC",0,1,2,25,9,7,1,0,1,0,0
+"weak_dynamics",12,500,3,"EBIC + t-test screen",0,1,1,27,9,7,1,0,1,0,0
+"weak_dynamics",12,500,3,"EBIC, arrows from contemporaneous graph only",0,1,2,25,9,3,0,5,1,0,0
+"weak_dynamics",12,500,3,"residual search, EBIC",0,1,NA,NA,9,3,0,5,1,0,0
+"weak_dynamics",12,500,4,"BIC",1,1,4,29,9,5,3,0,1,0,0
+"weak_dynamics",12,500,4,"EBIC",0,1,2,30,9,5,3,0,1,0,0
+"weak_dynamics",12,500,4,"EBIC + t-test screen",0,1,0,30,9,6,2,0,1,0,0
+"weak_dynamics",12,500,4,"EBIC, arrows from contemporaneous graph only",0,1,2,30,9,3,0,5,1,0,0
+"weak_dynamics",12,500,4,"residual search, EBIC",0,1,NA,NA,9,3,0,5,1,0,0
+"weak_dynamics",12,500,5,"BIC",0,0,0,25,9,6,3,0,0,0,0
+"weak_dynamics",12,500,5,"EBIC",0,0,0,26,9,6,3,0,0,0,0
+"weak_dynamics",12,500,5,"EBIC + t-test screen",0,0,0,29,9,6,3,0,0,0,0
+"weak_dynamics",12,500,5,"EBIC, arrows from contemporaneous graph only",0,0,0,26,9,3,0,6,0,0,0
+"weak_dynamics",12,500,5,"residual search, EBIC",0,0,NA,NA,9,3,0,6,0,0,0
+"weak_dynamics",12,2000,1,"BIC",0,0,1,13,9,9,0,0,0,0,0
+"weak_dynamics",12,2000,1,"EBIC",0,0,0,14,9,9,0,0,0,0,0
+"weak_dynamics",12,2000,1,"EBIC + t-test screen",0,0,0,16,9,9,0,0,0,0,0
+"weak_dynamics",12,2000,1,"EBIC, arrows from contemporaneous graph only",0,0,0,14,9,3,0,6,0,0,0
+"weak_dynamics",12,2000,1,"residual search, EBIC",0,0,NA,NA,9,3,0,6,0,0,0
+"weak_dynamics",12,2000,2,"BIC",0,0,1,11,9,9,0,0,0,0,0
+"weak_dynamics",12,2000,2,"EBIC",0,0,1,14,9,9,0,0,0,0,0
+"weak_dynamics",12,2000,2,"EBIC + t-test screen",0,0,1,16,9,9,0,0,0,0,0
+"weak_dynamics",12,2000,2,"EBIC, arrows from contemporaneous graph only",0,0,1,14,9,3,0,6,0,0,0
+"weak_dynamics",12,2000,2,"residual search, EBIC",0,0,NA,NA,9,3,0,6,0,0,0
+"weak_dynamics",12,2000,3,"BIC",1,0,5,14,9,8,1,0,0,0,0
+"weak_dynamics",12,2000,3,"EBIC",0,0,3,19,9,6,3,0,0,0,0
+"weak_dynamics",12,2000,3,"EBIC + t-test screen",0,0,2,21,9,6,3,0,0,0,0
+"weak_dynamics",12,2000,3,"EBIC, arrows from contemporaneous graph only",0,0,3,19,9,3,0,6,0,0,0
+"weak_dynamics",12,2000,3,"residual search, EBIC",0,0,NA,NA,9,3,0,6,0,0,0
+"weak_dynamics",12,2000,4,"BIC",0,0,1,13,9,9,0,0,0,0,0
+"weak_dynamics",12,2000,4,"EBIC",0,0,1,17,9,9,0,0,0,0,0
+"weak_dynamics",12,2000,4,"EBIC + t-test screen",0,0,0,17,9,9,0,0,0,0,0
+"weak_dynamics",12,2000,4,"EBIC, arrows from contemporaneous graph only",0,0,1,17,9,3,0,6,0,0,0
+"weak_dynamics",12,2000,4,"residual search, EBIC",0,0,NA,NA,9,3,0,6,0,0,0
+"weak_dynamics",12,2000,5,"BIC",0,0,0,9,9,9,0,0,0,0,0
+"weak_dynamics",12,2000,5,"EBIC",0,0,0,15,9,8,1,0,0,0,0
+"weak_dynamics",12,2000,5,"EBIC + t-test screen",0,0,0,16,9,8,1,0,0,0,0
+"weak_dynamics",12,2000,5,"EBIC, arrows from contemporaneous graph only",0,0,0,15,9,5,1,3,0,0,0
+"weak_dynamics",12,2000,5,"residual search, EBIC",0,0,NA,NA,9,4,2,3,0,0,0
+"weak_dynamics",13,500,1,"BIC",0,0,2,27,9,8,1,0,0,0,0
+"weak_dynamics",13,500,1,"EBIC",0,0,1,28,9,8,1,0,0,0,0
+"weak_dynamics",13,500,1,"EBIC + t-test screen",0,0,0,32,9,8,1,0,0,0,0
+"weak_dynamics",13,500,1,"EBIC, arrows from contemporaneous graph only",0,0,1,28,9,2,0,7,0,0,0
+"weak_dynamics",13,500,1,"residual search, EBIC",0,1,NA,NA,9,5,2,1,1,0,0
+"weak_dynamics",13,500,2,"BIC",1,0,4,20,9,8,1,0,0,0,0
+"weak_dynamics",13,500,2,"EBIC",0,1,2,26,9,6,2,0,1,0,0
+"weak_dynamics",13,500,2,"EBIC + t-test screen",0,1,1,25,9,6,2,0,1,0,0
+"weak_dynamics",13,500,2,"EBIC, arrows from contemporaneous graph only",0,1,2,26,9,5,2,1,1,0,0
+"weak_dynamics",13,500,2,"residual search, EBIC",0,1,NA,NA,9,5,2,1,1,0,0
+"weak_dynamics",13,500,3,"BIC",0,0,4,23,9,7,2,0,0,0,0
+"weak_dynamics",13,500,3,"EBIC",0,1,3,26,9,4,4,0,1,0,0
+"weak_dynamics",13,500,3,"EBIC + t-test screen",0,0,2,28,9,7,1,1,0,0,0
+"weak_dynamics",13,500,3,"EBIC, arrows from contemporaneous graph only",0,1,3,26,9,4,4,0,1,0,0
+"weak_dynamics",13,500,3,"residual search, EBIC",0,1,NA,NA,9,5,2,1,1,0,0
+"weak_dynamics",13,500,4,"BIC",0,0,4,27,9,7,2,0,0,0,0
+"weak_dynamics",13,500,4,"EBIC",1,0,3,31,9,7,2,0,0,0,0
+"weak_dynamics",13,500,4,"EBIC + t-test screen",1,1,1,31,9,5,3,0,1,0,0
+"weak_dynamics",13,500,4,"EBIC, arrows from contemporaneous graph only",1,0,3,31,9,2,0,7,0,0,0
+"weak_dynamics",13,500,4,"residual search, EBIC",0,1,NA,NA,9,5,2,1,1,0,0
+"weak_dynamics",13,500,5,"BIC",0,0,7,22,9,8,1,0,0,0,0
+"weak_dynamics",13,500,5,"EBIC",0,1,4,28,9,6,2,0,1,0,0
+"weak_dynamics",13,500,5,"EBIC + t-test screen",0,0,4,28,9,8,1,0,0,0,0
+"weak_dynamics",13,500,5,"EBIC, arrows from contemporaneous graph only",0,1,4,28,9,5,2,1,1,0,0
+"weak_dynamics",13,500,5,"residual search, EBIC",0,1,NA,NA,9,5,2,1,1,0,0
+"weak_dynamics",13,2000,1,"BIC",0,0,0,9,9,9,0,0,0,0,0
+"weak_dynamics",13,2000,1,"EBIC",0,0,0,12,9,9,0,0,0,0,0
+"weak_dynamics",13,2000,1,"EBIC + t-test screen",0,0,0,14,9,9,0,0,0,0,0
+"weak_dynamics",13,2000,1,"EBIC, arrows from contemporaneous graph only",0,0,0,12,9,2,0,7,0,0,0
+"weak_dynamics",13,2000,1,"residual search, EBIC",0,1,NA,NA,9,5,2,1,1,0,0
+"weak_dynamics",13,2000,2,"BIC",0,0,0,8,9,9,0,0,0,0,0
+"weak_dynamics",13,2000,2,"EBIC",0,0,0,11,9,9,0,0,0,0,0
+"weak_dynamics",13,2000,2,"EBIC + t-test screen",0,0,1,14,9,9,0,0,0,0,0
+"weak_dynamics",13,2000,2,"EBIC, arrows from contemporaneous graph only",0,0,0,11,9,2,0,7,0,0,0
+"weak_dynamics",13,2000,2,"residual search, EBIC",0,1,NA,NA,9,5,2,1,1,0,0
+"weak_dynamics",13,2000,3,"BIC",0,0,1,8,9,9,0,0,0,0,0
+"weak_dynamics",13,2000,3,"EBIC",0,0,0,11,9,9,0,0,0,0,0
+"weak_dynamics",13,2000,3,"EBIC + t-test screen",0,0,0,13,9,9,0,0,0,0,0
+"weak_dynamics",13,2000,3,"EBIC, arrows from contemporaneous graph only",0,0,0,11,9,2,0,7,0,0,0
+"weak_dynamics",13,2000,3,"residual search, EBIC",0,1,NA,NA,9,5,2,1,1,0,0
+"weak_dynamics",13,2000,4,"BIC",0,0,1,12,9,9,0,0,0,0,0
+"weak_dynamics",13,2000,4,"EBIC",0,0,1,16,9,9,0,0,0,0,0
+"weak_dynamics",13,2000,4,"EBIC + t-test screen",0,0,0,16,9,9,0,0,0,0,0
+"weak_dynamics",13,2000,4,"EBIC, arrows from contemporaneous graph only",0,0,1,16,9,2,0,7,0,0,0
+"weak_dynamics",13,2000,4,"residual search, EBIC",0,1,NA,NA,9,5,2,1,1,0,0
+"weak_dynamics",13,2000,5,"BIC",0,0,3,9,9,9,0,0,0,0,0
+"weak_dynamics",13,2000,5,"EBIC",0,0,2,12,9,9,0,0,0,0,0
+"weak_dynamics",13,2000,5,"EBIC + t-test screen",0,0,1,13,9,9,0,0,0,0,0
+"weak_dynamics",13,2000,5,"EBIC, arrows from contemporaneous graph only",0,0,2,12,9,2,0,7,0,0,0
+"weak_dynamics",13,2000,5,"residual search, EBIC",0,1,NA,NA,9,5,2,1,1,0,0
+"weak_dynamics",14,500,1,"BIC",2,0,5,24,9,7,2,0,0,0,0
+"weak_dynamics",14,500,1,"EBIC",2,1,1,30,9,5,3,0,1,0,0
+"weak_dynamics",14,500,1,"EBIC + t-test screen",0,1,1,31,9,6,2,0,1,0,0
+"weak_dynamics",14,500,1,"EBIC, arrows from contemporaneous graph only",2,1,1,30,9,5,2,1,1,0,0
+"weak_dynamics",14,500,1,"residual search, EBIC",0,1,NA,NA,9,6,2,0,1,0,0
+"weak_dynamics",14,500,2,"BIC",0,0,6,22,9,8,1,0,0,0,0
+"weak_dynamics",14,500,2,"EBIC",0,1,0,26,9,6,2,0,1,0,0
+"weak_dynamics",14,500,2,"EBIC + t-test screen",0,1,0,27,9,6,2,0,1,0,0
+"weak_dynamics",14,500,2,"EBIC, arrows from contemporaneous graph only",0,1,0,26,9,6,2,0,1,0,0
+"weak_dynamics",14,500,2,"residual search, EBIC",0,1,NA,NA,9,6,2,0,1,0,0
+"weak_dynamics",14,500,3,"BIC",0,0,6,21,9,9,0,0,0,0,0
+"weak_dynamics",14,500,3,"EBIC",0,1,2,28,9,6,2,0,1,0,0
+"weak_dynamics",14,500,3,"EBIC + t-test screen",0,1,1,27,9,6,2,0,1,0,0
+"weak_dynamics",14,500,3,"EBIC, arrows from contemporaneous graph only",0,1,2,28,9,6,2,0,1,0,0
+"weak_dynamics",14,500,3,"residual search, EBIC",0,1,NA,NA,9,6,2,0,1,0,0
+"weak_dynamics",14,500,4,"BIC",0,0,6,28,9,6,3,0,0,0,0
+"weak_dynamics",14,500,4,"EBIC",0,1,4,33,9,5,3,0,1,0,0
+"weak_dynamics",14,500,4,"EBIC + t-test screen",0,1,3,32,9,5,3,0,1,0,0
+"weak_dynamics",14,500,4,"EBIC, arrows from contemporaneous graph only",0,1,4,33,9,5,1,2,1,0,0
+"weak_dynamics",14,500,4,"residual search, EBIC",0,1,NA,NA,9,6,2,0,1,0,0
+"weak_dynamics",14,500,5,"BIC",1,0,3,25,9,7,2,0,0,0,0
+"weak_dynamics",14,500,5,"EBIC",2,1,2,29,9,5,3,0,1,0,0
+"weak_dynamics",14,500,5,"EBIC + t-test screen",0,0,1,29,9,6,3,0,0,0,0
+"weak_dynamics",14,500,5,"EBIC, arrows from contemporaneous graph only",2,1,2,29,9,5,3,0,1,0,0
+"weak_dynamics",14,500,5,"residual search, EBIC",0,1,NA,NA,9,6,2,0,1,0,0
+"weak_dynamics",14,2000,1,"BIC",0,0,5,3,9,9,0,0,0,0,0
+"weak_dynamics",14,2000,1,"EBIC",0,0,1,15,9,8,1,0,0,0,0
+"weak_dynamics",14,2000,1,"EBIC + t-test screen",0,1,3,17,9,6,2,0,1,0,0
+"weak_dynamics",14,2000,1,"EBIC, arrows from contemporaneous graph only",0,0,1,15,9,2,0,7,0,0,0
+"weak_dynamics",14,2000,1,"residual search, EBIC",0,1,NA,NA,9,6,2,0,1,0,0
+"weak_dynamics",14,2000,2,"BIC",0,0,4,9,9,9,0,0,0,0,0
+"weak_dynamics",14,2000,2,"EBIC",0,0,1,11,9,9,0,0,0,0,0
+"weak_dynamics",14,2000,2,"EBIC + t-test screen",0,1,3,13,9,6,2,0,1,0,0
+"weak_dynamics",14,2000,2,"EBIC, arrows from contemporaneous graph only",0,0,1,11,9,2,0,7,0,0,0
+"weak_dynamics",14,2000,2,"residual search, EBIC",0,1,NA,NA,9,6,2,0,1,0,0
+"weak_dynamics",14,2000,3,"BIC",1,0,1,9,9,9,0,0,0,0,0
+"weak_dynamics",14,2000,3,"EBIC",0,0,1,15,9,9,0,0,0,0,0
+"weak_dynamics",14,2000,3,"EBIC + t-test screen",0,0,1,17,9,9,0,0,0,0,0
+"weak_dynamics",14,2000,3,"EBIC, arrows from contemporaneous graph only",0,0,1,15,9,2,0,7,0,0,0
+"weak_dynamics",14,2000,3,"residual search, EBIC",0,1,NA,NA,9,6,2,0,1,0,0
+"weak_dynamics",14,2000,4,"BIC",1,1,5,12,9,6,2,0,1,0,0
+"weak_dynamics",14,2000,4,"EBIC",0,1,3,13,9,6,2,0,1,0,0
+"weak_dynamics",14,2000,4,"EBIC + t-test screen",0,1,0,12,9,6,2,0,1,0,0
+"weak_dynamics",14,2000,4,"EBIC, arrows from contemporaneous graph only",0,1,3,13,9,6,2,0,1,0,0
+"weak_dynamics",14,2000,4,"residual search, EBIC",0,1,NA,NA,9,6,2,0,1,0,0
+"weak_dynamics",14,2000,5,"BIC",0,0,0,13,9,9,0,0,0,0,0
+"weak_dynamics",14,2000,5,"EBIC",0,0,0,16,9,9,0,0,0,0,0
+"weak_dynamics",14,2000,5,"EBIC + t-test screen",0,1,2,18,9,6,2,0,1,0,0
+"weak_dynamics",14,2000,5,"EBIC, arrows from contemporaneous graph only",0,0,0,16,9,2,0,7,0,0,0
+"weak_dynamics",14,2000,5,"residual search, EBIC",0,1,NA,NA,9,6,2,0,1,0,0
+"weak_dynamics",15,500,1,"BIC",1,0,4,26,7,5,2,0,0,0,0
+"weak_dynamics",15,500,1,"EBIC",1,0,2,28,7,5,2,0,0,0,0
+"weak_dynamics",15,500,1,"EBIC + t-test screen",1,0,2,30,7,5,2,0,0,0,0
+"weak_dynamics",15,500,1,"EBIC, arrows from contemporaneous graph only",1,0,2,28,7,3,0,4,0,0,0
+"weak_dynamics",15,500,1,"residual search, EBIC",1,0,NA,NA,7,3,0,4,0,0,0
+"weak_dynamics",15,500,2,"BIC",0,0,5,26,7,5,2,0,0,0,0
+"weak_dynamics",15,500,2,"EBIC",1,0,1,30,7,3,4,0,0,0,0
+"weak_dynamics",15,500,2,"EBIC + t-test screen",0,0,0,31,7,7,0,0,0,0,0
+"weak_dynamics",15,500,2,"EBIC, arrows from contemporaneous graph only",1,0,1,30,7,3,4,0,0,0,0
+"weak_dynamics",15,500,2,"residual search, EBIC",0,0,NA,NA,7,3,1,3,0,0,0
+"weak_dynamics",15,500,3,"BIC",0,0,4,28,7,7,0,0,0,0,0
+"weak_dynamics",15,500,3,"EBIC",0,0,0,32,7,7,0,0,0,0,0
+"weak_dynamics",15,500,3,"EBIC + t-test screen",0,0,0,33,7,6,1,0,0,0,0
+"weak_dynamics",15,500,3,"EBIC, arrows from contemporaneous graph only",0,0,0,32,7,2,0,5,0,0,0
+"weak_dynamics",15,500,3,"residual search, EBIC",0,0,NA,NA,7,2,2,3,0,0,0
+"weak_dynamics",15,500,4,"BIC",2,0,5,21,7,3,4,0,0,0,0
+"weak_dynamics",15,500,4,"EBIC",0,0,0,27,7,7,0,0,0,0,0
+"weak_dynamics",15,500,4,"EBIC + t-test screen",0,0,1,28,7,7,0,0,0,0,0
+"weak_dynamics",15,500,4,"EBIC, arrows from contemporaneous graph only",0,0,0,27,7,2,0,5,0,0,0
+"weak_dynamics",15,500,4,"residual search, EBIC",0,0,NA,NA,7,2,0,5,0,0,0
+"weak_dynamics",15,500,5,"BIC",3,0,0,22,7,6,1,0,0,0,0
+"weak_dynamics",15,500,5,"EBIC",1,0,0,29,7,3,4,0,0,0,0
+"weak_dynamics",15,500,5,"EBIC + t-test screen",1,0,0,29,7,6,1,0,0,0,0
+"weak_dynamics",15,500,5,"EBIC, arrows from contemporaneous graph only",1,0,0,29,7,3,4,0,0,0,0
+"weak_dynamics",15,500,5,"residual search, EBIC",1,0,NA,NA,7,2,2,3,0,0,0
+"weak_dynamics",15,2000,1,"BIC",0,0,1,13,7,6,1,0,0,0,0
+"weak_dynamics",15,2000,1,"EBIC",0,0,1,16,7,6,1,0,0,0,0
+"weak_dynamics",15,2000,1,"EBIC + t-test screen",0,0,2,19,7,5,2,0,0,0,0
+"weak_dynamics",15,2000,1,"EBIC, arrows from contemporaneous graph only",0,0,1,16,7,2,0,5,0,0,0
+"weak_dynamics",15,2000,1,"residual search, EBIC",0,0,NA,NA,7,2,0,5,0,0,0
+"weak_dynamics",15,2000,2,"BIC",0,0,1,11,7,7,0,0,0,0,0
+"weak_dynamics",15,2000,2,"EBIC",0,0,1,14,7,7,0,0,0,0,0
+"weak_dynamics",15,2000,2,"EBIC + t-test screen",0,0,0,17,7,7,0,0,0,0,0
+"weak_dynamics",15,2000,2,"EBIC, arrows from contemporaneous graph only",0,0,1,14,7,2,0,5,0,0,0
+"weak_dynamics",15,2000,2,"residual search, EBIC",0,0,NA,NA,7,2,0,5,0,0,0
+"weak_dynamics",15,2000,3,"BIC",0,0,4,12,7,7,0,0,0,0,0
+"weak_dynamics",15,2000,3,"EBIC",0,0,1,17,7,6,1,0,0,0,0
+"weak_dynamics",15,2000,3,"EBIC + t-test screen",0,0,1,21,7,6,1,0,0,0,0
+"weak_dynamics",15,2000,3,"EBIC, arrows from contemporaneous graph only",0,0,1,17,7,2,0,5,0,0,0
+"weak_dynamics",15,2000,3,"residual search, EBIC",0,0,NA,NA,7,2,0,5,0,0,0
+"weak_dynamics",15,2000,4,"BIC",0,0,2,13,7,7,0,0,0,0,0
+"weak_dynamics",15,2000,4,"EBIC",0,0,1,16,7,7,0,0,0,0,0
+"weak_dynamics",15,2000,4,"EBIC + t-test screen",0,0,1,21,7,7,0,0,0,0,0
+"weak_dynamics",15,2000,4,"EBIC, arrows from contemporaneous graph only",0,0,1,16,7,2,0,5,0,0,0
+"weak_dynamics",15,2000,4,"residual search, EBIC",0,0,NA,NA,7,2,0,5,0,0,0
+"weak_dynamics",15,2000,5,"BIC",0,0,1,11,7,7,0,0,0,0,0
+"weak_dynamics",15,2000,5,"EBIC",0,0,0,14,7,6,1,0,0,0,0
+"weak_dynamics",15,2000,5,"EBIC + t-test screen",0,0,0,15,7,6,1,0,0,0,0
+"weak_dynamics",15,2000,5,"EBIC, arrows from contemporaneous graph only",0,0,0,14,7,2,0,5,0,0,0
+"weak_dynamics",15,2000,5,"residual search, EBIC",0,0,NA,NA,7,2,0,5,0,0,0
+"weak_dynamics",16,500,1,"BIC",0,0,3,29,9,8,1,0,0,0,0
+"weak_dynamics",16,500,1,"EBIC",0,0,1,31,9,7,1,1,0,0,0
+"weak_dynamics",16,500,1,"EBIC + t-test screen",0,0,0,32,9,7,1,1,0,0,0
+"weak_dynamics",16,500,1,"EBIC, arrows from contemporaneous graph only",0,0,1,31,9,5,0,4,0,0,0
+"weak_dynamics",16,500,1,"residual search, EBIC",0,0,NA,NA,9,5,0,4,0,0,0
+"weak_dynamics",16,500,2,"BIC",0,0,3,25,9,7,2,0,0,0,0
+"weak_dynamics",16,500,2,"EBIC",0,0,1,29,9,7,2,0,0,0,0
+"weak_dynamics",16,500,2,"EBIC + t-test screen",0,0,0,29,9,7,2,0,0,0,0
+"weak_dynamics",16,500,2,"EBIC, arrows from contemporaneous graph only",0,0,1,29,9,5,0,4,0,0,0
+"weak_dynamics",16,500,2,"residual search, EBIC",0,0,NA,NA,9,5,0,4,0,0,0
+"weak_dynamics",16,500,3,"BIC",0,0,1,28,9,9,0,0,0,0,0
+"weak_dynamics",16,500,3,"EBIC",0,0,0,29,9,8,1,0,0,0,0
+"weak_dynamics",16,500,3,"EBIC + t-test screen",1,0,0,30,9,7,2,0,0,0,0
+"weak_dynamics",16,500,3,"EBIC, arrows from contemporaneous graph only",0,0,0,29,9,5,0,4,0,0,0
+"weak_dynamics",16,500,3,"residual search, EBIC",1,1,NA,NA,9,5,2,1,1,0,0
+"weak_dynamics",16,500,4,"BIC",0,0,0,27,9,7,2,0,0,0,0
+"weak_dynamics",16,500,4,"EBIC",0,0,0,27,9,7,2,0,0,0,0
+"weak_dynamics",16,500,4,"EBIC + t-test screen",0,0,0,29,9,7,2,0,0,0,0
+"weak_dynamics",16,500,4,"EBIC, arrows from contemporaneous graph only",0,0,0,27,9,5,0,4,0,0,0
+"weak_dynamics",16,500,4,"residual search, EBIC",0,0,NA,NA,9,5,0,4,0,0,0
+"weak_dynamics",16,500,5,"BIC",1,1,7,27,9,3,5,0,1,0,0
+"weak_dynamics",16,500,5,"EBIC",1,1,2,32,9,5,3,0,1,0,0
+"weak_dynamics",16,500,5,"EBIC + t-test screen",1,1,1,32,9,5,3,0,1,0,0
+"weak_dynamics",16,500,5,"EBIC, arrows from contemporaneous graph only",1,1,2,32,9,5,2,1,1,0,0
+"weak_dynamics",16,500,5,"residual search, EBIC",0,0,NA,NA,9,5,0,4,0,0,0
+"weak_dynamics",16,2000,1,"BIC",1,0,1,14,9,8,1,0,0,0,0
+"weak_dynamics",16,2000,1,"EBIC",0,0,0,20,9,9,0,0,0,0,0
+"weak_dynamics",16,2000,1,"EBIC + t-test screen",0,0,1,22,9,9,0,0,0,0,0
+"weak_dynamics",16,2000,1,"EBIC, arrows from contemporaneous graph only",0,0,0,20,9,5,0,4,0,0,0
+"weak_dynamics",16,2000,1,"residual search, EBIC",0,0,NA,NA,9,5,0,4,0,0,0
+"weak_dynamics",16,2000,2,"BIC",1,0,3,15,9,7,2,0,0,0,0
+"weak_dynamics",16,2000,2,"EBIC",1,0,1,18,9,7,2,0,0,0,0
+"weak_dynamics",16,2000,2,"EBIC + t-test screen",1,0,0,17,9,8,1,0,0,0,0
+"weak_dynamics",16,2000,2,"EBIC, arrows from contemporaneous graph only",1,0,1,18,9,3,0,6,0,0,0
+"weak_dynamics",16,2000,2,"residual search, EBIC",0,0,NA,NA,9,5,0,4,0,0,0
+"weak_dynamics",16,2000,3,"BIC",1,0,1,16,9,9,0,0,0,0,0
+"weak_dynamics",16,2000,3,"EBIC",0,0,1,18,9,9,0,0,0,0,0
+"weak_dynamics",16,2000,3,"EBIC + t-test screen",1,0,0,23,9,8,1,0,0,0,0
+"weak_dynamics",16,2000,3,"EBIC, arrows from contemporaneous graph only",0,0,1,18,9,5,0,4,0,0,0
+"weak_dynamics",16,2000,3,"residual search, EBIC",0,0,NA,NA,9,5,0,4,0,0,0
+"weak_dynamics",16,2000,4,"BIC",0,0,3,15,9,7,2,0,0,0,0
+"weak_dynamics",16,2000,4,"EBIC",0,0,1,20,9,6,3,0,0,0,0
+"weak_dynamics",16,2000,4,"EBIC + t-test screen",0,0,0,21,9,6,3,0,0,0,0
+"weak_dynamics",16,2000,4,"EBIC, arrows from contemporaneous graph only",0,0,1,20,9,5,0,4,0,0,0
+"weak_dynamics",16,2000,4,"residual search, EBIC",0,0,NA,NA,9,5,0,4,0,0,0
+"weak_dynamics",16,2000,5,"BIC",0,0,2,18,9,8,1,0,0,0,0
+"weak_dynamics",16,2000,5,"EBIC",0,0,0,21,9,8,1,0,0,0,0
+"weak_dynamics",16,2000,5,"EBIC + t-test screen",0,0,0,23,9,8,1,0,0,0,0
+"weak_dynamics",16,2000,5,"EBIC, arrows from contemporaneous graph only",0,0,0,21,9,5,0,4,0,0,0
+"weak_dynamics",16,2000,5,"residual search, EBIC",0,0,NA,NA,9,5,0,4,0,0,0
+"weak_dynamics",17,500,1,"BIC",1,0,3,25,6,5,1,0,0,0,0
+"weak_dynamics",17,500,1,"EBIC",1,0,1,28,6,5,1,0,0,0,0
+"weak_dynamics",17,500,1,"EBIC + t-test screen",0,0,0,30,6,6,0,0,0,0,0
+"weak_dynamics",17,500,1,"EBIC, arrows from contemporaneous graph only",1,0,1,28,6,3,0,3,0,0,0
+"weak_dynamics",17,500,1,"residual search, EBIC",0,0,NA,NA,6,4,0,2,0,0,0
+"weak_dynamics",17,500,2,"BIC",0,0,3,23,6,6,0,0,0,0,0
+"weak_dynamics",17,500,2,"EBIC",0,0,0,27,6,6,0,0,0,0,0
+"weak_dynamics",17,500,2,"EBIC + t-test screen",0,0,0,31,6,6,0,0,0,0,0
+"weak_dynamics",17,500,2,"EBIC, arrows from contemporaneous graph only",0,0,0,27,6,4,0,2,0,0,0
+"weak_dynamics",17,500,2,"residual search, EBIC",0,0,NA,NA,6,4,0,2,0,0,0
+"weak_dynamics",17,500,3,"BIC",0,0,4,25,6,5,1,0,0,0,0
+"weak_dynamics",17,500,3,"EBIC",0,0,0,27,6,5,1,0,0,0,0
+"weak_dynamics",17,500,3,"EBIC + t-test screen",0,0,0,28,6,5,1,0,0,0,0
+"weak_dynamics",17,500,3,"EBIC, arrows from contemporaneous graph only",0,0,0,27,6,4,0,2,0,0,0
+"weak_dynamics",17,500,3,"residual search, EBIC",0,0,NA,NA,6,4,0,2,0,0,0
+"weak_dynamics",17,500,4,"BIC",2,0,5,24,6,3,3,0,0,0,0
+"weak_dynamics",17,500,4,"EBIC",1,0,1,31,6,5,1,0,0,0,0
+"weak_dynamics",17,500,4,"EBIC + t-test screen",1,0,1,32,6,5,1,0,0,0,0
+"weak_dynamics",17,500,4,"EBIC, arrows from contemporaneous graph only",1,0,1,31,6,3,0,3,0,0,0
+"weak_dynamics",17,500,4,"residual search, EBIC",0,0,NA,NA,6,4,0,2,0,0,0
+"weak_dynamics",17,500,5,"BIC",1,0,2,28,6,5,1,0,0,0,0
+"weak_dynamics",17,500,5,"EBIC",1,0,0,30,6,5,1,0,0,0,0
+"weak_dynamics",17,500,5,"EBIC + t-test screen",1,0,0,31,6,5,1,0,0,0,0
+"weak_dynamics",17,500,5,"EBIC, arrows from contemporaneous graph only",1,0,0,30,6,3,0,3,0,0,0
+"weak_dynamics",17,500,5,"residual search, EBIC",0,0,NA,NA,6,4,0,2,0,0,0
+"weak_dynamics",17,2000,1,"BIC",0,0,0,16,6,6,0,0,0,0,0
+"weak_dynamics",17,2000,1,"EBIC",0,0,0,19,6,6,0,0,0,0,0
+"weak_dynamics",17,2000,1,"EBIC + t-test screen",1,0,0,22,6,5,1,0,0,0,0
+"weak_dynamics",17,2000,1,"EBIC, arrows from contemporaneous graph only",0,0,0,19,6,4,0,2,0,0,0
+"weak_dynamics",17,2000,1,"residual search, EBIC",0,0,NA,NA,6,4,0,2,0,0,0
+"weak_dynamics",17,2000,2,"BIC",0,0,1,10,6,6,0,0,0,0,0
+"weak_dynamics",17,2000,2,"EBIC",0,0,0,16,6,6,0,0,0,0,0
+"weak_dynamics",17,2000,2,"EBIC + t-test screen",1,0,0,20,6,5,1,0,0,0,0
+"weak_dynamics",17,2000,2,"EBIC, arrows from contemporaneous graph only",0,0,0,16,6,4,0,2,0,0,0
+"weak_dynamics",17,2000,2,"residual search, EBIC",0,0,NA,NA,6,4,0,2,0,0,0
+"weak_dynamics",17,2000,3,"BIC",0,0,1,13,6,6,0,0,0,0,0
+"weak_dynamics",17,2000,3,"EBIC",0,0,0,15,6,6,0,0,0,0,0
+"weak_dynamics",17,2000,3,"EBIC + t-test screen",1,0,2,17,6,5,1,0,0,0,0
+"weak_dynamics",17,2000,3,"EBIC, arrows from contemporaneous graph only",0,0,0,15,6,4,0,2,0,0,0
+"weak_dynamics",17,2000,3,"residual search, EBIC",0,0,NA,NA,6,4,0,2,0,0,0
+"weak_dynamics",17,2000,4,"BIC",0,0,1,14,6,6,0,0,0,0,0
+"weak_dynamics",17,2000,4,"EBIC",0,0,0,16,6,6,0,0,0,0,0
+"weak_dynamics",17,2000,4,"EBIC + t-test screen",1,0,0,21,6,5,1,0,0,0,0
+"weak_dynamics",17,2000,4,"EBIC, arrows from contemporaneous graph only",0,0,0,16,6,4,0,2,0,0,0
+"weak_dynamics",17,2000,4,"residual search, EBIC",0,0,NA,NA,6,4,0,2,0,0,0
+"weak_dynamics",17,2000,5,"BIC",1,0,1,12,6,6,0,0,0,0,0
+"weak_dynamics",17,2000,5,"EBIC",1,0,0,17,6,6,0,0,0,0,0
+"weak_dynamics",17,2000,5,"EBIC + t-test screen",1,0,0,18,6,6,0,0,0,0,0
+"weak_dynamics",17,2000,5,"EBIC, arrows from contemporaneous graph only",1,0,0,17,6,6,0,0,0,0,0
+"weak_dynamics",17,2000,5,"residual search, EBIC",0,0,NA,NA,6,4,0,2,0,0,0
+"weak_dynamics",18,500,1,"BIC",3,0,3,24,7,3,4,0,0,0,0
+"weak_dynamics",18,500,1,"EBIC",2,1,1,28,7,4,2,0,1,0,0
+"weak_dynamics",18,500,1,"EBIC + t-test screen",2,1,1,28,7,4,2,0,1,0,0
+"weak_dynamics",18,500,1,"EBIC, arrows from contemporaneous graph only",2,1,1,28,7,4,1,1,1,0,0
+"weak_dynamics",18,500,1,"residual search, EBIC",2,1,NA,NA,7,4,1,1,1,0,0
+"weak_dynamics",18,500,2,"BIC",1,0,5,24,7,4,3,0,0,0,0
+"weak_dynamics",18,500,2,"EBIC",0,0,2,30,7,3,4,0,0,0,0
+"weak_dynamics",18,500,2,"EBIC + t-test screen",0,0,1,30,7,3,4,0,0,0,0
+"weak_dynamics",18,500,2,"EBIC, arrows from contemporaneous graph only",0,0,2,30,7,2,2,3,0,0,0
+"weak_dynamics",18,500,2,"residual search, EBIC",0,0,NA,NA,7,2,2,3,0,0,0
+"weak_dynamics",18,500,3,"BIC",0,0,8,29,7,5,2,0,0,0,0
+"weak_dynamics",18,500,3,"EBIC",0,0,1,29,7,5,2,0,0,0,0
+"weak_dynamics",18,500,3,"EBIC + t-test screen",1,0,1,31,7,6,1,0,0,0,0
+"weak_dynamics",18,500,3,"EBIC, arrows from contemporaneous graph only",0,0,1,29,7,0,0,7,0,0,0
+"weak_dynamics",18,500,3,"residual search, EBIC",1,0,NA,NA,7,2,0,5,0,0,0
+"weak_dynamics",18,500,4,"BIC",0,0,2,23,7,5,2,0,0,0,0
+"weak_dynamics",18,500,4,"EBIC",0,0,0,28,7,5,2,0,0,0,0
+"weak_dynamics",18,500,4,"EBIC + t-test screen",0,0,1,28,7,4,3,0,0,0,0
+"weak_dynamics",18,500,4,"EBIC, arrows from contemporaneous graph only",0,0,0,28,7,0,0,7,0,0,0
+"weak_dynamics",18,500,4,"residual search, EBIC",0,0,NA,NA,7,0,0,7,0,0,0
+"weak_dynamics",18,500,5,"BIC",0,0,5,27,7,5,2,0,0,0,0
+"weak_dynamics",18,500,5,"EBIC",0,0,1,29,7,5,2,0,0,0,0
+"weak_dynamics",18,500,5,"EBIC + t-test screen",0,0,1,30,7,4,3,0,0,0,0
+"weak_dynamics",18,500,5,"EBIC, arrows from contemporaneous graph only",0,0,1,29,7,5,1,1,0,0,0
+"weak_dynamics",18,500,5,"residual search, EBIC",0,0,NA,NA,7,0,0,7,0,0,0
+"weak_dynamics",18,2000,1,"BIC",0,0,3,13,7,6,1,0,0,0,0
+"weak_dynamics",18,2000,1,"EBIC",0,0,0,21,7,5,2,0,0,0,0
+"weak_dynamics",18,2000,1,"EBIC + t-test screen",0,0,0,22,7,5,2,0,0,0,0
+"weak_dynamics",18,2000,1,"EBIC, arrows from contemporaneous graph only",0,0,0,21,7,0,0,7,0,0,0
+"weak_dynamics",18,2000,1,"residual search, EBIC",0,0,NA,NA,7,0,0,7,0,0,0
+"weak_dynamics",18,2000,2,"BIC",0,0,4,12,7,5,2,0,0,0,0
+"weak_dynamics",18,2000,2,"EBIC",0,0,1,18,7,5,2,0,0,0,0
+"weak_dynamics",18,2000,2,"EBIC + t-test screen",0,0,2,19,7,4,3,0,0,0,0
+"weak_dynamics",18,2000,2,"EBIC, arrows from contemporaneous graph only",0,0,1,18,7,0,0,7,0,0,0
+"weak_dynamics",18,2000,2,"residual search, EBIC",0,0,NA,NA,7,0,0,7,0,0,0
+"weak_dynamics",18,2000,3,"BIC",0,0,1,16,7,6,1,0,0,0,0
+"weak_dynamics",18,2000,3,"EBIC",0,0,1,20,7,6,1,0,0,0,0
+"weak_dynamics",18,2000,3,"EBIC + t-test screen",0,0,1,20,7,6,1,0,0,0,0
+"weak_dynamics",18,2000,3,"EBIC, arrows from contemporaneous graph only",0,0,1,20,7,0,0,7,0,0,0
+"weak_dynamics",18,2000,3,"residual search, EBIC",0,0,NA,NA,7,0,0,7,0,0,0
+"weak_dynamics",18,2000,4,"BIC",0,0,0,15,7,6,1,0,0,0,0
+"weak_dynamics",18,2000,4,"EBIC",0,0,0,25,7,5,2,0,0,0,0
+"weak_dynamics",18,2000,4,"EBIC + t-test screen",0,0,0,25,7,5,2,0,0,0,0
+"weak_dynamics",18,2000,4,"EBIC, arrows from contemporaneous graph only",0,0,0,25,7,0,0,7,0,0,0
+"weak_dynamics",18,2000,4,"residual search, EBIC",0,0,NA,NA,7,0,0,7,0,0,0
+"weak_dynamics",18,2000,5,"BIC",0,0,1,16,7,5,2,0,0,0,0
+"weak_dynamics",18,2000,5,"EBIC",0,0,0,18,7,5,2,0,0,0,0
+"weak_dynamics",18,2000,5,"EBIC + t-test screen",0,0,0,18,7,5,2,0,0,0,0
+"weak_dynamics",18,2000,5,"EBIC, arrows from contemporaneous graph only",0,0,0,18,7,0,0,7,0,0,0
+"weak_dynamics",18,2000,5,"residual search, EBIC",0,0,NA,NA,7,0,0,7,0,0,0
+"weak_dynamics",19,500,1,"BIC",1,0,6,22,7,7,0,0,0,0,0
+"weak_dynamics",19,500,1,"EBIC",0,0,1,26,7,6,1,0,0,0,0
+"weak_dynamics",19,500,1,"EBIC + t-test screen",0,0,1,26,7,6,1,0,0,0,0
+"weak_dynamics",19,500,1,"EBIC, arrows from contemporaneous graph only",0,0,1,26,7,6,0,1,0,0,0
+"weak_dynamics",19,500,1,"residual search, EBIC",1,0,NA,NA,7,6,1,0,0,0,0
+"weak_dynamics",19,500,2,"BIC",1,0,5,26,7,2,5,0,0,0,0
+"weak_dynamics",19,500,2,"EBIC",1,0,2,28,7,2,5,0,0,0,0
+"weak_dynamics",19,500,2,"EBIC + t-test screen",2,0,1,27,7,3,4,0,0,0,0
+"weak_dynamics",19,500,2,"EBIC, arrows from contemporaneous graph only",1,0,2,28,7,0,0,7,0,0,0
+"weak_dynamics",19,500,2,"residual search, EBIC",0,0,NA,NA,7,6,0,1,0,0,0
+"weak_dynamics",19,500,3,"BIC",2,0,8,23,7,3,4,0,0,0,0
+"weak_dynamics",19,500,3,"EBIC",0,0,2,28,7,7,0,0,0,0,0
+"weak_dynamics",19,500,3,"EBIC + t-test screen",0,0,0,28,7,7,0,0,0,0,0
+"weak_dynamics",19,500,3,"EBIC, arrows from contemporaneous graph only",0,0,2,28,7,6,0,1,0,0,0
+"weak_dynamics",19,500,3,"residual search, EBIC",1,0,NA,NA,7,6,1,0,0,0,0
+"weak_dynamics",19,500,4,"BIC",1,0,4,24,7,6,1,0,0,0,0
+"weak_dynamics",19,500,4,"EBIC",0,0,2,29,7,6,1,0,0,0,0
+"weak_dynamics",19,500,4,"EBIC + t-test screen",0,0,2,29,7,6,1,0,0,0,0
+"weak_dynamics",19,500,4,"EBIC, arrows from contemporaneous graph only",0,0,2,29,7,6,0,1,0,0,0
+"weak_dynamics",19,500,4,"residual search, EBIC",1,0,NA,NA,7,6,0,1,0,0,0
+"weak_dynamics",19,500,5,"BIC",0,0,3,20,7,7,0,0,0,0,0
+"weak_dynamics",19,500,5,"EBIC",0,0,0,25,7,7,0,0,0,0,0
+"weak_dynamics",19,500,5,"EBIC + t-test screen",0,0,0,28,7,7,0,0,0,0,0
+"weak_dynamics",19,500,5,"EBIC, arrows from contemporaneous graph only",0,0,0,25,7,6,0,1,0,0,0
+"weak_dynamics",19,500,5,"residual search, EBIC",0,0,NA,NA,7,6,0,1,0,0,0
+"weak_dynamics",19,2000,1,"BIC",0,0,4,13,7,7,0,0,0,0,0
+"weak_dynamics",19,2000,1,"EBIC",0,0,2,14,7,7,0,0,0,0,0
+"weak_dynamics",19,2000,1,"EBIC + t-test screen",0,0,0,16,7,7,0,0,0,0,0
+"weak_dynamics",19,2000,1,"EBIC, arrows from contemporaneous graph only",0,0,2,14,7,6,0,1,0,0,0
+"weak_dynamics",19,2000,1,"residual search, EBIC",0,0,NA,NA,7,6,0,1,0,0,0
+"weak_dynamics",19,2000,2,"BIC",0,0,2,14,7,7,0,0,0,0,0
+"weak_dynamics",19,2000,2,"EBIC",0,0,0,17,7,7,0,0,0,0,0
+"weak_dynamics",19,2000,2,"EBIC + t-test screen",0,0,1,19,7,6,1,0,0,0,0
+"weak_dynamics",19,2000,2,"EBIC, arrows from contemporaneous graph only",0,0,0,17,7,6,0,1,0,0,0
+"weak_dynamics",19,2000,2,"residual search, EBIC",0,0,NA,NA,7,6,0,1,0,0,0
+"weak_dynamics",19,2000,3,"BIC",3,0,5,20,7,4,3,0,0,0,0
+"weak_dynamics",19,2000,3,"EBIC",0,0,0,18,7,7,0,0,0,0,0
+"weak_dynamics",19,2000,3,"EBIC + t-test screen",0,0,1,21,7,6,1,0,0,0,0
+"weak_dynamics",19,2000,3,"EBIC, arrows from contemporaneous graph only",0,0,0,18,7,6,0,1,0,0,0
+"weak_dynamics",19,2000,3,"residual search, EBIC",1,0,NA,NA,7,6,0,1,0,0,0
+"weak_dynamics",19,2000,4,"BIC",0,0,0,12,7,7,0,0,0,0,0
+"weak_dynamics",19,2000,4,"EBIC",0,0,0,13,7,7,0,0,0,0,0
+"weak_dynamics",19,2000,4,"EBIC + t-test screen",0,0,0,18,7,7,0,0,0,0,0
+"weak_dynamics",19,2000,4,"EBIC, arrows from contemporaneous graph only",0,0,0,13,7,6,0,1,0,0,0
+"weak_dynamics",19,2000,4,"residual search, EBIC",0,0,NA,NA,7,6,0,1,0,0,0
+"weak_dynamics",19,2000,5,"BIC",1,0,5,14,7,6,1,0,0,0,0
+"weak_dynamics",19,2000,5,"EBIC",0,0,5,16,7,6,1,0,0,0,0
+"weak_dynamics",19,2000,5,"EBIC + t-test screen",0,0,3,19,7,6,1,0,0,0,0
+"weak_dynamics",19,2000,5,"EBIC, arrows from contemporaneous graph only",0,0,5,16,7,6,0,1,0,0,0
+"weak_dynamics",19,2000,5,"residual search, EBIC",0,0,NA,NA,7,6,0,1,0,0,0
+"weak_dynamics",20,500,1,"BIC",1,0,1,28,5,3,2,0,0,0,0
+"weak_dynamics",20,500,1,"EBIC",1,0,0,29,5,3,2,0,0,0,0
+"weak_dynamics",20,500,1,"EBIC + t-test screen",1,1,0,34,5,3,1,0,1,0,0
+"weak_dynamics",20,500,1,"EBIC, arrows from contemporaneous graph only",1,0,0,29,5,0,0,5,0,0,0
+"weak_dynamics",20,500,1,"residual search, EBIC",0,0,NA,NA,5,0,0,5,0,0,0
+"weak_dynamics",20,500,2,"BIC",0,0,2,28,5,3,2,0,0,0,0
+"weak_dynamics",20,500,2,"EBIC",0,0,2,29,5,3,2,0,0,0,0
+"weak_dynamics",20,500,2,"EBIC + t-test screen",0,1,0,29,5,1,3,0,1,0,0
+"weak_dynamics",20,500,2,"EBIC, arrows from contemporaneous graph only",0,0,2,29,5,0,0,5,0,0,0
+"weak_dynamics",20,500,2,"residual search, EBIC",0,1,NA,NA,5,0,0,4,1,0,0
+"weak_dynamics",20,500,3,"BIC",0,1,7,28,5,2,2,0,1,0,0
+"weak_dynamics",20,500,3,"EBIC",0,1,1,31,5,3,1,0,1,0,0
+"weak_dynamics",20,500,3,"EBIC + t-test screen",0,1,0,30,5,3,1,0,1,0,0
+"weak_dynamics",20,500,3,"EBIC, arrows from contemporaneous graph only",0,1,1,31,5,0,0,4,1,0,0
+"weak_dynamics",20,500,3,"residual search, EBIC",0,1,NA,NA,5,0,0,4,1,0,0
+"weak_dynamics",20,500,4,"BIC",0,1,2,27,5,3,1,0,1,0,0
+"weak_dynamics",20,500,4,"EBIC",0,1,0,31,5,3,1,0,1,0,0
+"weak_dynamics",20,500,4,"EBIC + t-test screen",0,1,0,31,5,3,1,0,1,0,0
+"weak_dynamics",20,500,4,"EBIC, arrows from contemporaneous graph only",0,1,0,31,5,0,0,4,1,0,0
+"weak_dynamics",20,500,4,"residual search, EBIC",0,1,NA,NA,5,0,0,4,1,0,0
+"weak_dynamics",20,500,5,"BIC",1,1,3,26,5,3,1,0,1,0,0
+"weak_dynamics",20,500,5,"EBIC",0,1,2,30,5,2,2,0,1,0,0
+"weak_dynamics",20,500,5,"EBIC + t-test screen",0,1,0,29,5,3,1,0,1,0,0
+"weak_dynamics",20,500,5,"EBIC, arrows from contemporaneous graph only",0,1,2,30,5,0,0,4,1,0,0
+"weak_dynamics",20,500,5,"residual search, EBIC",0,1,NA,NA,5,0,0,4,1,0,0
+"weak_dynamics",20,2000,1,"BIC",0,0,0,15,5,5,0,0,0,0,0
+"weak_dynamics",20,2000,1,"EBIC",0,1,0,19,5,3,1,0,1,0,0
+"weak_dynamics",20,2000,1,"EBIC + t-test screen",0,1,0,19,5,3,1,0,1,0,0
+"weak_dynamics",20,2000,1,"EBIC, arrows from contemporaneous graph only",0,1,0,19,5,0,0,4,1,0,0
+"weak_dynamics",20,2000,1,"residual search, EBIC",0,1,NA,NA,5,0,0,4,1,0,0
+"weak_dynamics",20,2000,2,"BIC",0,0,3,12,5,5,0,0,0,0,0
+"weak_dynamics",20,2000,2,"EBIC",0,0,1,16,5,4,1,0,0,0,0
+"weak_dynamics",20,2000,2,"EBIC + t-test screen",0,0,1,19,5,4,1,0,0,0,0
+"weak_dynamics",20,2000,2,"EBIC, arrows from contemporaneous graph only",0,0,1,16,5,0,0,5,0,0,0
+"weak_dynamics",20,2000,2,"residual search, EBIC",0,0,NA,NA,5,0,0,5,0,0,0
+"weak_dynamics",20,2000,3,"BIC",0,0,1,9,5,5,0,0,0,0,0
+"weak_dynamics",20,2000,3,"EBIC",0,0,0,13,5,5,0,0,0,0,0
+"weak_dynamics",20,2000,3,"EBIC + t-test screen",0,0,0,15,5,5,0,0,0,0,0
+"weak_dynamics",20,2000,3,"EBIC, arrows from contemporaneous graph only",0,0,0,13,5,0,0,5,0,0,0
+"weak_dynamics",20,2000,3,"residual search, EBIC",0,0,NA,NA,5,0,0,5,0,0,0
+"weak_dynamics",20,2000,4,"BIC",1,0,1,12,5,5,0,0,0,0,0
+"weak_dynamics",20,2000,4,"EBIC",0,0,2,19,5,4,1,0,0,0,0
+"weak_dynamics",20,2000,4,"EBIC + t-test screen",0,0,1,19,5,5,0,0,0,0,0
+"weak_dynamics",20,2000,4,"EBIC, arrows from contemporaneous graph only",0,0,2,19,5,0,0,5,0,0,0
+"weak_dynamics",20,2000,4,"residual search, EBIC",0,0,NA,NA,5,0,0,5,0,0,0
+"weak_dynamics",20,2000,5,"BIC",0,1,3,11,5,3,1,0,1,0,0
+"weak_dynamics",20,2000,5,"EBIC",0,0,0,14,5,5,0,0,0,0,0
+"weak_dynamics",20,2000,5,"EBIC + t-test screen",0,0,0,15,5,5,0,0,0,0,0
+"weak_dynamics",20,2000,5,"EBIC, arrows from contemporaneous graph only",0,0,0,14,5,0,0,5,0,0,0
+"weak_dynamics",20,2000,5,"residual search, EBIC",0,1,NA,NA,5,0,0,4,1,0,0

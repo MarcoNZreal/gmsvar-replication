@@ -1,0 +1,7 @@
+           arrow         identified_by adjacency arrow_freq reversed
+1      cons->gdp contemporaneous graph     1.000      0.716    0.284
+2       inv->gdp contemporaneous graph     1.000      0.759    0.241
+3   dunemp->cons        lag exclusions     0.813      0.345    0.468
+4    dunemp->inv        lag exclusions     0.947      0.550    0.397
+5   dtbill->infl        lag exclusions     0.879      0.339    0.540
+6 dunemp->dtbill        lag exclusions     0.952      0.624    0.329

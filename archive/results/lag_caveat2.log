@@ -1,0 +1,7 @@
+controls (true contemporaneous links): true lags 7 0 | AR terms only 7 0 | no lagged parents 2 0 
+
+Bootstrap of the real data (200 moving-block resamples), the 7 arrows of the fit:
+mean number identified in the same direction as the fit / reversed:  A (all re-estimated)  3.73 2.51 
+                                                                  B (re-estimated contemporaneous links, fit's lags)  3.73 2.51 
+                                                                  C (fit's contemporaneous links, re-estimated lags)  7 0 
+resamples with contemporaneous skeleton and directions identical to the fit: 0.005 ; lag structure identical: 0 ; mean lag-parent differences: 22.5 

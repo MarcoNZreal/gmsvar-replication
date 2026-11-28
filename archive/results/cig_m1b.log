@@ -1,0 +1,10 @@
+M1b n=100 reps=1000 done (4s)
+M1b n=200 reps=1000 done (4s)
+M1b n=500 reps=1000 done (10s)
+M1b n=1000 reps=1000 done (12s)
+M1b n=2000 reps=1000 done (23s)
+M1b n=5000 reps=500 done (26s)
+M1b n=10000 reps=300 done (38s)
+M1b n=20000 reps=200 done (45s)
+M1b n=50000 reps=200 done (83s)
+total 82.66654 s

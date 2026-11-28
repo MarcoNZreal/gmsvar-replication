@@ -1,0 +1,10 @@
+Code (archive/R, revision/scripts, revision/py, *.sh): GNU General Public License, version 2 or (at your option) any later version.
+See https://www.gnu.org/licenses/old-licenses/gpl-2.0.html.
+
+Data (archive/data/macro_us.csv): derived from the statsmodels "macrodata" set (US Federal Reserve
+and Bureau of Labor Statistics series), in the public domain.
+
+Result files (archive/results, archive/paper, revision/results): Creative Commons Attribution 4.0
+International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/.
+
+Copyright (c) the authors: M. Reale, A. Lin, G. Tunnicliffe Wilson, C. Price and B. Robertson.

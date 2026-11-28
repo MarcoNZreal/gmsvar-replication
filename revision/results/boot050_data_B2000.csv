@@ -1,0 +1,7 @@
+"arrow","identified_by","adjacency","arrow_freq","reversed"
+"cons->gdp","contemporaneous graph",1,0.7155,0.2845
+"inv->gdp","contemporaneous graph",1,0.759,0.241
+"dunemp->cons","lag exclusions",0.813,0.3455,0.4675
+"dunemp->inv","lag exclusions",0.947,0.5505,0.3965
+"dtbill->infl","lag exclusions",0.879,0.3385,0.5405
+"dunemp->dtbill","lag exclusions",0.952,0.6235,0.3285

@@ -1,0 +1,19 @@
+null device 
+          1 
+lagged links > 50%:
+    from     to lag   freq
+1   infl   infl   3 0.9845
+2 dunemp dunemp   1 0.8985
+3   infl   infl   2 0.8650
+4    inv   cons   1 0.8585
+5   cons   infl   1 0.8130
+6 dtbill dtbill   2 0.6250
+7   infl   cons   1 0.6110
+8   infl   infl   1 0.5955
+contemporaneous arrows > 50%:
+    from     to   freq in_fit
+1   cons    gdp 0.7155   TRUE
+2    inv    gdp 0.7590   TRUE
+3 dunemp dtbill 0.6235   TRUE
+4 dunemp    inv 0.5505   TRUE
+5   infl dtbill 0.5405  FALSE

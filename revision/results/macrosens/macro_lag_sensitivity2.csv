@@ -1,0 +1,7 @@
+"arrow","identified_by","n_lag_vstructures","lags_to_add","compelled_after_all_added","every_smaller_set_leaves_compelled"
+"cons -> gdp","contemporaneous graph",0," -> cons",TRUE,NA
+"inv -> gdp","contemporaneous graph",0," -> inv",TRUE,NA
+"dunemp -> cons","lag exclusions",2,"infl(t-1) -> dunemp; dtbill(t-1) -> dunemp",TRUE,TRUE
+"dunemp -> inv","lag exclusions",3,"gdp(t-1) -> dunemp; dtbill(t-1) -> dunemp; gdp(t-3) -> dunemp",TRUE,TRUE
+"dtbill -> infl","lag exclusions",4,"infl(t-1) -> dtbill; dtbill(t-1) -> dtbill; infl(t-2) -> dtbill; infl(t-3) -> dtbill",TRUE,TRUE
+"dunemp -> dtbill","lag exclusions",2,"dtbill(t-2) -> dunemp; dtbill(t-3) -> dunemp",TRUE,TRUE

@@ -1,0 +1,16 @@
+"a","b","adjacency","a_to_b_compelled","b_to_a_compelled"
+"gdp","cons",1,0.35,0.65
+"gdp","inv",1,0.29,0.71
+"infl","dtbill",0.965,0.455,0.51
+"dtbill","dunemp",0.96,0.275,0.685
+"inv","dunemp",0.945,0.465,0.48
+"cons","dunemp",0.85,0.53,0.32
+"cons","dtbill",0.555,0.375,0.18
+"cons","inv",0.485,0.28,0.205
+"gdp","dunemp",0.295,0.13,0.165
+"cons","infl",0.25,0.12,0.13
+"gdp","infl",0.125,0.05,0.075
+"gdp","dtbill",0.105,0.055,0.05
+"inv","infl",0.08,0.02,0.06
+"infl","dunemp",0.08,0.055,0.025
+"inv","dtbill",0.075,0.04,0.035

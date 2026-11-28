@@ -1,0 +1,21 @@
+
+===== ebic_gamma = 0.0: 7 contemporaneous links, 21 lagged links =====
+  cons    -> gdp     adjacency 1.00, fitted direction 0.63, reverse 0.37
+  inv     -> gdp     adjacency 1.00, fitted direction 0.70, reverse 0.30
+  dunemp  -> cons    adjacency 0.80, fitted direction 0.34, reverse 0.46
+  dunemp  -> inv     adjacency 0.95, fitted direction 0.51, reverse 0.44
+  dtbill  -> infl    adjacency 0.94, fitted direction 0.36, reverse 0.58
+  cons    -> dtbill  adjacency 0.65, fitted direction 0.39, reverse 0.26
+  dunemp  -> dtbill  adjacency 0.97, fitted direction 0.62, reverse 0.34
+  lagged links in > 50% of resamples: 14
+  mean share of fitted arrows kept: 0.51
+
+===== ebic_gamma = 0.5: 6 contemporaneous links, 14 lagged links =====
+  cons    -> gdp     adjacency 1.00, fitted direction 0.72, reverse 0.28
+  inv     -> gdp     adjacency 1.00, fitted direction 0.76, reverse 0.24
+  dunemp  -> cons    adjacency 0.81, fitted direction 0.35, reverse 0.47
+  dunemp  -> inv     adjacency 0.95, fitted direction 0.55, reverse 0.40
+  dtbill  -> infl    adjacency 0.88, fitted direction 0.34, reverse 0.54
+  dunemp  -> dtbill  adjacency 0.95, fitted direction 0.62, reverse 0.33
+  lagged links in > 50% of resamples: 8
+  mean share of fitted arrows kept: 0.56

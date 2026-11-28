@@ -1,0 +1,4 @@
+M1 n=500 alpha=0.01 reps=20 skel_err=5.85 sec=0.095
+M1 n=500 alpha=0.05 reps=20 skel_err=5.60 sec=0.104
+M1 n=2000 alpha=0.01 reps=20 skel_err=3.55 sec=0.179
+M1 n=2000 alpha=0.05 reps=20 skel_err=2.35 sec=0.186

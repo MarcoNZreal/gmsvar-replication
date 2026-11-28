@@ -1,0 +1,2 @@
+R7 n=500 reps=20 gmsvar unscreened skel_err=8.75
+R7 n=2000 reps=20 gmsvar unscreened skel_err=0.95

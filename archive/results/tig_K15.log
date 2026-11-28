@@ -1,0 +1,2 @@
+{'model': 'K15', 'n': 1000, 'alpha': 0.01, 'reps': 10, 'skel_err': np.float64(22.4), 'sec': np.float64(38.03501303195954)}
+{'model': 'K15', 'n': 1000, 'alpha': 0.05, 'reps': 10, 'skel_err': np.float64(22.3), 'sec': np.float64(54.25747323036194)}

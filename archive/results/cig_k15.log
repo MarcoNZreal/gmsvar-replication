@@ -1,0 +1,5 @@
+K15 n=300 reps=200 done (2s)
+K15 n=1000 reps=200 done (3s)
+K15 n=3000 reps=200 done (8s)
+K15 n=10000 reps=200 done (20s)
+total 20.2046 s

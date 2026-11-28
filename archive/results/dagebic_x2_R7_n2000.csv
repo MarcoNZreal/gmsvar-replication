@@ -1,0 +1,3 @@
+"model","n","reps","method","equiv","SHD_skel","sec_per_fit"
+"R7",2000,100,"EBIC",0.64,0.92,0.10817
+"R7",2000,100,"EBIC-ORACLE",0.72,0.69,0.01358

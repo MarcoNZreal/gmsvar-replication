@@ -1,0 +1,3 @@
+"model","n","reps","method","equiv","SHD_skel","sec_per_fit"
+"K15",300,60,"EBIC",0,12.6666666666667,1.88676666666667
+"K15",300,60,"EBIC-ORACLE",0,8.9,0.4768

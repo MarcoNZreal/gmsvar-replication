@@ -1,0 +1,9 @@
+  model     n reps      method equiv SHD_skel sec_per_fit
+1    R7   200  100        EBIC  0.00    19.27     0.11960
+2    R7   200  100 EBIC-ORACLE  0.00    15.75     0.01447
+3    R7   500  100        EBIC  0.02     8.81     0.11687
+4    R7   500  100 EBIC-ORACLE  0.02     6.91     0.01445
+5    R7  2000  100        EBIC  0.64     0.92     0.10817
+6    R7  2000  100 EBIC-ORACLE  0.72     0.69     0.01358
+7    R7 10000  100        EBIC  0.94     0.07     0.09821
+8    R7 10000  100 EBIC-ORACLE  0.99     0.01     0.01607

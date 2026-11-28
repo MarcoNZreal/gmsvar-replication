@@ -1,0 +1,4 @@
+M1 n=500 reps=20 PC-ts(.01) skel_err=0.50
+R7 n=500 reps=20 PC-ts(.01) skel_err=19.45
+R7 n=2000 reps=20 PC-ts(.01) skel_err=8.60
+K15 n=1000 reps=10 PC-ts(.01) skel_err=16.60

@@ -1,0 +1,9 @@
+M1 lam=0.425: max|Theta diff| = 7.27e-10; edges ours 15, package 15, disagreements 0
+M1 lam=0.085: max|Theta diff| = 2.43e-08; edges ours 25, package 25, disagreements 0
+M1 lam=0.017: max|Theta diff| = 4.23e-07; edges ours 29, package 29, disagreements 0
+R7 lam=0.354: max|Theta diff| = 5.43e-10; edges ours 50, package 50, disagreements 0
+R7 lam=0.071: max|Theta diff| = 1.28e-08; edges ours 202, package 202, disagreements 0
+R7 lam=0.014: max|Theta diff| = 5.34e-08; edges ours 276, package 276, disagreements 0
+K15 lam=0.462: max|Theta diff| = 1.54e-08; edges ours 257, package 257, disagreements 0
+K15 lam=0.092: max|Theta diff| = 3.06e-07; edges ours 330, package 330, disagreements 0
+K15 lam=0.018: max|Theta diff| = 5.38e-07; edges ours 503, package 503, disagreements 0

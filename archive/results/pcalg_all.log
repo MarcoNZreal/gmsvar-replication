@@ -1,0 +1,5 @@
+M1 n=500 reps=20 GES=3.15 (0.0s) PC=7.95 (0.0s)
+ TRUEM1 n=2000 reps=20 GES=2.95 (0.0s) PC=6.90 (0.0s)
+ TRUEM2 n=500 reps=10 GES=64.70 (0.3s) PC=89.80 (0.3s)
+ TRUEM2 n=2000 reps=10 GES=57.40 (0.3s) PC=89.60 (0.5s)
+ TRUE

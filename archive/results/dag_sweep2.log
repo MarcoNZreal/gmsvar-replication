@@ -1,0 +1,5 @@
+R7 n=200 done (297s)
+R7 n=500 done (326s)
+R7 n=2000 done (516s)
+R7 n=10000 done (560s)
+total 559.8818 s

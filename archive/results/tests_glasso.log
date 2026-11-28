@@ -1,0 +1,7 @@
+lambda=0.300  edges=18 iters=7  KKT(zeros)=TRUE KKT(nonzeros)=TRUE W Theta=I:TRUE
+lambda=0.100  edges=22 iters=9  KKT(zeros)=TRUE KKT(nonzeros)=TRUE W Theta=I:TRUE
+lambda=0.030  edges=27 iters=14  KKT(zeros)=TRUE KKT(nonzeros)=TRUE W Theta=I:TRUE
+lambda=0.005  edges=32 iters=7  KKT(zeros)=TRUE KKT(nonzeros)=TRUE W Theta=I:TRUE
+lambda->0 vs inverse sample corr: 0.002269235 
+[PASS] glasso satisfies KKT conditions
+[PASS] glasso with entry-wise penalties satisfies KKT conditions

@@ -1,0 +1,7 @@
+"from","to","status","identified_by","adjacency","arrow","reversed","block"
+"cons","gdp","compelled","contemporaneous graph",1,0.6055,0.3945,20
+"inv","gdp","compelled","contemporaneous graph",1,0.668,0.332,20
+"dunemp","cons","compelled","lag exclusions",0.6985,0.2485,0.45,20
+"dunemp","inv","compelled","lag exclusions",0.9395,0.623,0.3165,20
+"dtbill","infl","compelled","lag exclusions",0.925,0.4085,0.5165,20
+"dunemp","dtbill","compelled","lag exclusions",0.9955,0.6535,0.342,20

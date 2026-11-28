@@ -1,0 +1,4 @@
+R7 n=500 alpha=0.01 m.max=3 reps=20 tpc=30.70 (0.6s)
+R7 n=500 alpha=0.05 m.max=3 reps=20 tpc=30.35 (0.8s)
+R7 n=2000 alpha=0.01 m.max=3 reps=20 tpc=28.75 (1.4s)
+R7 n=2000 alpha=0.05 m.max=3 reps=20 tpc=29.25 (1.9s)

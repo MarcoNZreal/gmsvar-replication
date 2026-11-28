@@ -1,0 +1,6 @@
+tig/*.txt
+*.o
+*.so
+.Rhistory
+.RData
+.Rproj.user

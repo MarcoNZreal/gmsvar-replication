@@ -1,0 +1,4 @@
+M1 n=500 reps=20 skel_err=3.15 sec=0.107
+M1 n=2000 reps=20 skel_err=2.95 sec=0.120
+M2 n=500: single fit exceeded 270 s, not run
+K15: not run

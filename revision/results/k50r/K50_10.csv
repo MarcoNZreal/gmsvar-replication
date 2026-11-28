@@ -1,0 +1,3 @@
+"design","method","score","score_truth","cc_FP","cc_FN","cl_FP","cl_FN","or_right","or_comp","secs"
+10,"ordering, 3 restarts",1534.25963817433,1558.49679679413,1,0,3,4,58,58,508.947000000001
+10,"arc: iterated hill climbing, equal time",1533.72069204132,1558.49679679413,2,0,2,4,58,58,508.975

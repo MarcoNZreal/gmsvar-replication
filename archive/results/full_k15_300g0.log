@@ -1,0 +1,6 @@
+          n r gamma same       dscore err_full err_heur  t_full t_heur
+elapsed 300 1     0 TRUE 1.104468e-10       18       18 183.774  2.991
+          n r gamma same       dscore err_full err_heur  t_full t_heur
+elapsed 300 2     0 TRUE 3.866489e-10       13       13 215.574  2.709
+          n r gamma same       dscore err_full err_heur  t_full t_heur
+elapsed 300 3     0 TRUE 2.899583e-10       24       24 223.377  3.082

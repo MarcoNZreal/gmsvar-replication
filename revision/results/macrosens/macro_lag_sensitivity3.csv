@@ -1,0 +1,7 @@
+"arrow","identified_by","n_added","added","still_compelled","minimal"
+"cons -> gdp","contemporaneous graph",2,"infl(t-1) -> gdp; dtbill(t-1) -> gdp",TRUE,TRUE
+"inv -> gdp","contemporaneous graph",4,"gdp(t-1) -> gdp; cons(t-1) -> gdp; dtbill(t-1) -> gdp; gdp(t-3) -> gdp",TRUE,TRUE
+"dunemp -> cons","lag exclusions",4,"infl(t-1) -> dunemp; dtbill(t-1) -> dunemp; cons(t-1) -> cons; dunemp(t-1) -> cons",FALSE,TRUE
+"dunemp -> inv","lag exclusions",4,"gdp(t-1) -> dunemp; dtbill(t-1) -> dunemp; gdp(t-3) -> dunemp; dunemp(t-1) -> inv",FALSE,TRUE
+"dtbill -> infl","lag exclusions",6,"infl(t-1) -> dtbill; dtbill(t-1) -> dtbill; infl(t-2) -> dtbill; infl(t-3) -> dtbill; dtbill(t-2) -> infl; dtbill(t-3) -> infl",TRUE,TRUE
+"dunemp -> dtbill","lag exclusions",4,"dtbill(t-2) -> dunemp; dtbill(t-3) -> dunemp; cons(t-1) -> dtbill; dunemp(t-1) -> dtbill",FALSE,TRUE

@@ -1,0 +1,6 @@
+M2 n=500 alpha=0.01 m.max=3 reps=10 tpc=90.40 (0.3s)
+ TRUEM2 n=500 alpha=0.05 m.max=3 reps=10 tpc=90.00 (0.3s)
+ TRUEM2 n=2000 alpha=0.01 m.max=3 reps=10 tpc=89.10 (0.4s)
+ TRUEM2 n=2000 alpha=0.05 m.max=3 reps=10 tpc=89.80 (0.5s)
+K15 n=1000 alpha=0.01 m.max=3 reps=5 tpc=33.80 (2.5s)
+ TRUEK15 n=1000 alpha=0.05 m.max=3 reps=5 tpc=33.40 (3.4s)

@@ -1,0 +1,6 @@
+K15 n=1000 r=6 err=23 (143s)
+ TRUEK15 n=1000 r=7 err=9 (162s)
+ TRUEK15 n=1000 r=8 err=21 (148s)
+ TRUEK15 n=1000 r=9 err=3 (142s)
+ TRUEK15 n=1000 r=10 err=28 (147s)
+ TRUE

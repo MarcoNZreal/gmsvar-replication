@@ -1,0 +1,4 @@
+R7 n=500 hc reps=20 skel_err=14.45 (0.2s)
+R7 n=500 tabu reps=20 skel_err=14.30 (0.3s)
+R7 n=2000 hc reps=20 skel_err=12.00 (0.9s)
+R7 n=2000 tabu reps=20 skel_err=11.85 (1.0s)

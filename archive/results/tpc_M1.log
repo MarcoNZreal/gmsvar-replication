@@ -1,0 +1,5 @@
+M1 n=500 alpha=0.01 m.max=3 reps=20 tpc=8.35 (0.0s)
+ TRUEM1 n=500 alpha=0.05 m.max=3 reps=20 tpc=8.20 (0.0s)
+ TRUEM1 n=2000 alpha=0.01 m.max=3 reps=20 tpc=8.25 (0.0s)
+ TRUEM1 n=2000 alpha=0.05 m.max=3 reps=20 tpc=7.30 (0.0s)
+ TRUE

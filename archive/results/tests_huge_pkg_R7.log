@@ -1,0 +1,9 @@
+M1 lambda=0.255: node-wise selections ours 6, disagreements with huge 0
+M1 lambda=0.085: node-wise selections ours 8, disagreements with huge 0
+M1 lambda=0.025: node-wise selections ours 13, disagreements with huge 0
+R7 lambda=0.212: node-wise selections ours 31, disagreements with huge 0
+R7 lambda=0.071: node-wise selections ours 62, disagreements with huge 0
+R7 lambda=0.021: node-wise selections ours 90, disagreements with huge 0
+K15 lambda=0.277: node-wise selections ours 53, disagreements with huge 0
+K15 lambda=0.092: node-wise selections ours 91, disagreements with huge 0
+K15 lambda=0.028: node-wise selections ours 169, disagreements with huge 0

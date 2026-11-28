@@ -1,0 +1,7 @@
+"from","to","adjacent","identified_correct","identified_reversed"
+"cons","gdp",1,0.97,0.03
+"inv","gdp",1,0.975,0.025
+"dunemp","cons",0.965,0.93,0.035
+"dunemp","inv",0.99,0.9,0.09
+"dtbill","infl",0.955,0.89,0.065
+"dunemp","dtbill",0.98,0.96,0.02

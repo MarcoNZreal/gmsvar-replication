@@ -1,0 +1,53 @@
+N = 202  k = 6  VAR(p) BIC by p: -4.894 -4.432 -3.851 -3.121  -> p = 1 
+scored cells: 51 
+edges selected among scored cells:
+GMTS .05      BIC      SIN      AGL      ANW 
+      17       14        9       26       19 
+     method contemp lagged
+1    no CIG       6      8
+2  GMTS .05       7      8
+3       BIC       6      4
+4       SIN       5      3
+5       AGL       6      7
+6       ANW       6      6
+7 PC-ts .01       5      5
+8 PC-ts .05       6      6
+Unscreened BIC search, contemporaneous edges:
+  cons -> gdp 
+  inv -> gdp 
+  dunemp -> cons 
+  dunemp -> inv 
+  dtbill -> infl 
+  dunemp -> dtbill 
+lagged parents (unscreened):
+  infl(t-1) -> cons 
+  dtbill(t-1) -> cons 
+  gdp(t-1) -> inv 
+  cons(t-1) -> inv 
+  dtbill(t-1) -> inv 
+  infl(t-1) -> infl 
+  cons(t-1) -> dunemp 
+  dunemp(t-1) -> dunemp 
+Jaccard agreement of skeletons:
+          no CIG GMTS .05  BIC  SIN  AGL  ANW PC-ts .01 PC-ts .05
+no CIG      1.00     0.61 0.71 0.57 0.80 0.73      0.71      0.73
+GMTS .05    0.61     1.00 0.67 0.53 0.56 0.59      0.47      0.50
+BIC         0.71     0.67 1.00 0.80 0.77 0.83      0.67      0.69
+SIN         0.57     0.53 0.80 1.00 0.62 0.67      0.64      0.54
+AGL         0.80     0.56 0.77 0.62 1.00 0.92      0.77      0.79
+ANW         0.73     0.59 0.83 0.67 0.92 1.00      0.69      0.71
+PC-ts .01   0.71     0.47 0.67 0.64 0.77 0.69      1.00      0.83
+PC-ts .05   0.73     0.50 0.69 0.54 0.79 0.71      0.83      1.00
+Bootstrap adjacency frequencies (top):
+        a      b full   bic dir_full_ab dir_full_ba
+1     gdp   cons 1.00 1.000        0.25       0.750
+2     gdp    inv 1.00 1.000        0.20       0.795
+15 dtbill dunemp 0.97 0.880        0.34       0.630
+13   infl dtbill 0.97 0.960        0.41       0.565
+12    inv dunemp 0.95 0.935        0.53       0.430
+9    cons dunemp 0.92 0.845        0.60       0.315
+8    cons dtbill 0.54 0.380        0.37       0.165
+6    cons    inv 0.42 0.445        0.23       0.185
+7    cons   infl 0.22 0.200        0.14       0.085
+5     gdp dunemp 0.17 0.035        0.10       0.070
+done

@@ -1,0 +1,5 @@
+[PASS] fast_best_parents == best_parents (200 random problems)
+M1 n=200: heuristic returns same parents as exact in 20/20 runs; score within 1e-6 of exact in 20/20
+M1 n=2000: heuristic returns same parents as exact in 20/20 runs; score within 1e-6 of exact in 20/20
+R7 n=200: heuristic returns same parents as exact in 5/6 runs; score within 1e-6 of exact in 5/6
+R7 n=2000: heuristic returns same parents as exact in 6/6 runs; score within 1e-6 of exact in 6/6

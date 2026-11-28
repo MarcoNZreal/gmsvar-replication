@@ -1,0 +1,13 @@
+M1 n=100 done (37s)
+M1 n=200 done (39s)
+M1 n=500 done (81s)
+M1 n=1000 done (88s)
+M1 n=2000 done (133s)
+M1 n=5000 done (155s)
+M1b n=100 done (164s)
+M1b n=200 done (189s)
+M1b n=500 done (202s)
+M1b n=1000 done (233s)
+M1b n=2000 done (252s)
+M1b n=5000 done (275s)
+total 275.2865 s

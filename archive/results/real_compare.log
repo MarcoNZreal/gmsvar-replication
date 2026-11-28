@@ -1,0 +1,21 @@
+                                              n_edges shared only_other
+VAR residual partial correlations, t test .05       8      6          2
+VAR residual partial correlations, BIC cutoff       7      6          1
+PC-ts, alpha = .01                                  5      5          0
+PC-ts, alpha = .05                                  6      5          1
+gmsvar, BIC-cutoff CIG                              6      6          0
+gmsvar, lag order 1 (BIC)                           6      6          0
+                                              only_gmsvar
+VAR residual partial correlations, t test .05           0
+VAR residual partial correlations, BIC cutoff           0
+PC-ts, alpha = .01                                      1
+PC-ts, alpha = .05                                      1
+gmsvar, BIC-cutoff CIG                                  0
+gmsvar, lag order 1 (BIC)                               0
+
+residual-graph edges (t .05): cons-dtbill cons-dunemp cons-inv dtbill-dunemp gdp-cons gdp-inv infl-dtbill inv-dunemp 
+gmsvar contemporaneous edges: cons-dunemp dtbill-dunemp gdp-cons gdp-inv infl-dtbill inv-dunemp 
+null device 
+          1 
+lagged links (non-diagonal) in the main fit: 8  diagonal AR terms: 6 
+max bootstrap-adjacency of excluded pairs: 0 

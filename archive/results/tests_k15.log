@@ -1,0 +1,4 @@
+K15 companion max |eig| = 0.8969
+[PASS] K15: closed-form zeros agree with population partial correlations; 555 scored cells, 120 true edges
+K15: true-edge |pcorr| < .05: 17, < .10: 39
+K15: max |sample - population| partial corr (n=4e5): 0.0056

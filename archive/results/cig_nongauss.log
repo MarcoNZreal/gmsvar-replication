@@ -1,0 +1,7 @@
+M1 n=200 reps=500 done (2s)
+M1 n=500 reps=500 done (3s)
+M2 n=200 reps=500 done (6s)
+M1 n=2000 reps=500 done (9s)
+M2 n=500 reps=500 done (11s)
+M2 n=2000 reps=500 done (18s)
+total 18.09957 s

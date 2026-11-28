@@ -1,0 +1,8 @@
+    from     to adjacent identified_correct identified_reversed
+1   cons    gdp     1.00               0.92               0.080
+2    inv    gdp     1.00               0.94               0.065
+3 dunemp   cons     0.94               0.82               0.120
+4 dunemp    inv     1.00               0.90               0.105
+5 dtbill   infl     0.97               0.73               0.240
+6   cons dtbill     0.56               0.42               0.140
+7 dunemp dtbill     0.94               0.88               0.060
