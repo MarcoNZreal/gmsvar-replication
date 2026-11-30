@@ -2,3 +2,4 @@
 .RData
 __pycache__/
 *.pyc
+revision/results/tsboss/series/
