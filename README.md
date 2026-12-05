@@ -3,7 +3,7 @@
 Code, data and results behind two papers by M. Reale, A. Lin, G. Tunnicliffe Wilson, C. Price and B. Robertson:
 
 * **Paper 1** — *Graphical identification of structural vector autoregressions through lag exclusions: consistency and reliability* (main paper and supplement);
-* **Paper 2** — *Graphical identification of structural vector autoregressions in practice: screening, stability of the arrows and the R package gmsvar*.
+* **Paper 2** — *Identification of structural vector autoregressions with R: the gmsvar package* (submitted to the Australian and New Zealand Journal of Statistics, Statistical Computing section). Paper 1 is on arXiv: 2611.40799.
 
 The methods are in the R package **gmsvar**, version **0.5.0** (https://github.com/MarcoNZreal/gmsvar, tag `v0.5.0`):
 
@@ -65,7 +65,9 @@ Paper 2:
 
 | Item | Script(s) | Result file(s) |
 |---|---|---|
-| Code listings and timings (Table 3 of Paper 2) | `paper2_listings.R` | printed output |
+| Code listings, including Figure 3 (graph with lagged links from `svar_dot()`, drawn with Graphviz) | `anzjs_listings.R` (run in a folder with `macro_us.csv`) | printed output, `fig_macro_dot.pdf` |
+| Timings (computing-cost table) | `paper2_listings.R` | printed output |
+| Figure 1 (ROC, black and white) | `fig_roc_bw.R` (run from `archive/`) | `fig_roc_bw.pdf` |
 | Screening theory evidence: edge selection, ROC, search after a screen | archive `cig_sim.R`, `dag_sim.R`, `screen_sim.R`, `glasso_sim.R`, `k30_sim.R`, `make_ext.R` | `archive/results/cig_*`, `dag_*`, `paper/figures/fig_roc.pdf` |
 | One hundred variables | `archive/R/k100_sim.R` | `archive/paper/tables/tab_k100.tex` |
 | Application | as Paper 1, §7; fit's contemporaneous DAG with each resample's lags: `macro_fitdag_reslags.R` | as Paper 1, §7 |
@@ -81,6 +83,7 @@ Versions 0.2 to 0.5.0 of the gmsvar search return identical graphs for the searc
 ## Versions of this archive
 
 * v1.0 — material for the papers as of 29 November 2026.
+* v1.3 — material for Paper 2 in its ANZJS form: `anzjs_listings.R`, `fig_roc_bw.R`, a record of the computing session (`revision/results/sessionInfo.txt`); standard errors of Table S7 of Paper 1 computed across designs (`tsboss_table.R`, as in v1.2).
 * v1.1 — adds the checks made for the editorial review of Paper 1 (`r7_split_050.R`, `r7_partial_cor.R`, `k30_single_null.R`, `macro_checks.R`, `macro_witness.R`), the comparison with TS-BOSS (`tsboss_*`), the Paper 2 check `macro_fitdag_reslags.R`, and the new title of Paper 1. The gmsvar package is unchanged (0.5.0).
 
 ## Approximate running times (two cores)
