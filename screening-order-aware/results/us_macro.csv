@@ -1,0 +1,145 @@
+"lags","N","X","Y","selected","lost.BIC.screen","lost.order.aware","BIC.increase.BIC.screen","BIC.increase.order.aware"
+1,201,"realgdp","realcons","X - Y1; X - Y","","",0,0
+1,201,"realgdp","realinv","X - X1; X - Y","X - X1","",14.2712,0
+1,201,"realgdp","realgovt","X - X1","","",0,0
+1,201,"realgdp","realdpi","X - Y; X - Y1","","",0,0
+1,201,"realgdp","cpi","X - X1; Y - Y1","","",0,0
+1,201,"realgdp","m1","X - X1; Y - Y1","","",0,0
+1,201,"realgdp","tbilrate","X - X1; X - Y","","",0,0
+1,201,"realgdp","unemp","X - Y; Y - X1; Y - Y1","","",0,0
+1,201,"realcons","realinv","X - X1; X - Y1; Y - X1","X - X1","",7.3017,0
+1,201,"realcons","realgovt","X - X1","","",0,0
+1,201,"realcons","realdpi","X - Y; X - Y1; Y - X1; Y - Y1","","",0,0
+1,201,"realcons","cpi","X - X1; X - Y1; Y - Y1","","",0,0
+1,201,"realcons","m1","X - X1; Y - Y1","","",0,0
+1,201,"realcons","tbilrate","X - X1; X - Y1; X - Y","","",0,0
+1,201,"realcons","unemp","X - Y; X - Y1; Y - X1; Y - Y1","","",0,0
+1,201,"realinv","realgovt","","","",0,0
+1,201,"realinv","realdpi","X - Y; X - Y1","","",0,0
+1,201,"realinv","cpi","Y - Y1","","",0,0
+1,201,"realinv","m1","Y - Y1","","",0,0
+1,201,"realinv","tbilrate","X - Y1; X - Y","","",0,0
+1,201,"realinv","unemp","X - Y; X - X1; Y - Y1","","",0,0
+1,201,"realgovt","realdpi","","","",0,0
+1,201,"realgovt","cpi","Y - Y1","","",0,0
+1,201,"realgovt","m1","Y - Y1","","",0,0
+1,201,"realgovt","tbilrate","","","",0,0
+1,201,"realgovt","unemp","Y - Y1","","",0,0
+1,201,"realdpi","cpi","X - Y1; Y - Y1","","",0,0
+1,201,"realdpi","m1","Y - Y1","","",0,0
+1,201,"realdpi","tbilrate","X - Y","","",0,0
+1,201,"realdpi","unemp","X - Y; Y - X1; Y - Y1","","",0,0
+1,201,"cpi","m1","X - Y; X - X1; X - Y1; Y - Y1","","",0,0
+1,201,"cpi","tbilrate","X - Y; X - X1","","",0,0
+1,201,"cpi","unemp","X - X1; Y - Y1","","",0,0
+1,201,"m1","tbilrate","X - X1; X - Y; Y - X1","","",0,0
+1,201,"m1","unemp","X - X1; Y - Y1","","",0,0
+1,201,"tbilrate","unemp","X - Y; Y - Y1","","",0,0
+2,200,"realgdp","realcons","X - Y1; X - Y2; X - Y","","",0,0
+2,200,"realgdp","realinv","X - X1; X - Y","X - X1","",16.0837,0
+2,200,"realgdp","realgovt","X - X1","","",0,0
+2,200,"realgdp","realdpi","X - Y; X - Y1; Y - X2","Y - X2","Y - X2",0.8566,0.6103
+2,200,"realgdp","cpi","X - X1; X - X2; X - Y2; Y - Y1; Y - Y2","","",0,0
+2,200,"realgdp","m1","X - X1; Y - Y1; Y - Y2","","",0,0
+2,200,"realgdp","tbilrate","X - X1; X - X2; X - Y2; X - Y","","",0,0
+2,200,"realgdp","unemp","X - Y; X - Y2; Y - X1; Y - Y1; Y - X2; Y - Y2","X - Y2; Y - X2; Y - Y2","",2.9669,0
+2,200,"realcons","realinv","X - X1; X - X2; Y - X1","X - X1; X - X2","X - X2",16.7824,3.766
+2,200,"realcons","realgovt","X - X1; X - X2","","",0,0
+2,200,"realcons","realdpi","X - Y; X - Y1; X - X2; Y - X1; Y - Y1","","",0,0
+2,200,"realcons","cpi","X - X1; X - Y1; X - X2; Y - X1; Y - Y1; Y - X2; Y - Y2","","",0,0
+2,200,"realcons","m1","X - X1; X - X2; Y - Y1; Y - Y2","","",0,0
+2,200,"realcons","tbilrate","X - X1; X - Y1; X - X2; X - Y","","",0,0
+2,200,"realcons","unemp","X - X1; X - X2; X - Y; Y - X1; Y - Y1","X - X1","",2.3031,0
+2,200,"realinv","realgovt","X - X1","X - X1","X - X1",0.2045,0.2045
+2,200,"realinv","realdpi","X - Y; X - Y1; Y - X2","","",0,0
+2,200,"realinv","cpi","X - X1; X - Y2; Y - Y1; Y - Y2","","",0,0
+2,200,"realinv","m1","X - X1; Y - Y1; Y - Y2","X - X1","X - X1",0.2045,0.2045
+2,200,"realinv","tbilrate","X - Y; X - Y1; Y - X2; Y - Y2","Y - X2","",1.6635,0
+2,200,"realinv","unemp","X - Y; X - Y2; Y - Y1","X - Y2","",1.242,0
+2,200,"realgovt","realdpi","","","",0,0
+2,200,"realgovt","cpi","Y - Y1; Y - Y2","","",0,0
+2,200,"realgovt","m1","Y - Y1; Y - Y2","","",0,0
+2,200,"realgovt","tbilrate","","","",0,0
+2,200,"realgovt","unemp","Y - Y1","","",0,0
+2,200,"realdpi","cpi","X - Y1; Y - Y1; Y - Y2","","",0,0
+2,200,"realdpi","m1","Y - Y1; Y - Y2","","",0,0
+2,200,"realdpi","tbilrate","X - Y","","",0,0
+2,200,"realdpi","unemp","X - Y; Y - X1; Y - Y1","","",0,0
+2,200,"cpi","m1","X - X1; X - X2; X - Y2; X - Y; Y - Y1; Y - X2; Y - Y2","","",0,0
+2,200,"cpi","tbilrate","X - Y; X - X1; X - Y1; X - X2","","",0,0
+2,200,"cpi","unemp","X - Y; X - X1; X - X2; Y - Y1; Y - X2","","",0,0
+2,200,"m1","tbilrate","X - X1; X - Y1; X - X2; X - Y; Y - X1","","",0,0
+2,200,"m1","unemp","X - Y; X - X1; X - X2; Y - Y1","X - Y","X - Y",1.4064,1.4064
+2,200,"tbilrate","unemp","X - Y; X - X2; Y - Y1; Y - X2","Y - X2","Y - X2",1.3795,1.3795
+3,199,"realgdp","realcons","X - Y1; X - Y2; X - Y; Y - Y3","","",0,0
+3,199,"realgdp","realinv","X - X1; X - X2; X - Y","X - X1; X - X2","",16.0433,0
+3,199,"realgdp","realgovt","X - X1; X - X2; Y - Y3","X - X2","X - X2",0.2674,0.2674
+3,199,"realgdp","realdpi","X - X1; X - Y1; X - X2; X - Y; Y - Y1; Y - X3","X - X1; X - X2","X - X2",1.1272,0.2944
+3,199,"realgdp","cpi","X - X1; X - X2; X - Y2; Y - Y1; Y - Y2; Y - X3; Y - Y3","X - Y2","X - Y2",4.3302,4.3302
+3,199,"realgdp","m1","X - X1; X - X2; Y - Y1; Y - Y2","X - X2","",0.2674,0
+3,199,"realgdp","tbilrate","X - X1; X - X2; X - Y2; X - Y; Y - Y3","","",0,0
+3,199,"realgdp","unemp","X - Y; X - Y2; Y - X1; Y - Y1; Y - X2; Y - Y2","X - Y2; Y - X2; Y - Y2","",3.273,0
+3,199,"realcons","realinv","X - Y; X - X2; X - X3; Y - X1","X - Y; X - X2","X - Y; X - X2",10.1159,3.7068
+3,199,"realcons","realgovt","X - X1; X - X2; X - X3; Y - Y3","","",0,0
+3,199,"realcons","realdpi","X - Y; X - Y1; X - X2; Y - X1; Y - Y1","X - X2","X - X2",5.005,1.9451
+3,199,"realcons","cpi","X - X1; X - Y1; X - X2; Y - X1; Y - Y1; Y - Y2; Y - Y3","X - X1","X - X1",2.085,2.085
+3,199,"realcons","m1","X - X1; X - X2; X - X3; Y - Y1; Y - Y2","","",0,0
+3,199,"realcons","tbilrate","X - X1; X - Y1; X - X2; X - Y; Y - Y2; Y - Y3","Y - Y2","",0.4008,0
+3,199,"realcons","unemp","X - X1; X - X2; X - Y2; X - X3; X - Y; Y - X1; Y - Y1","X - X1; X - Y2","X - X1",6.128,2.6729
+3,199,"realinv","realgovt","X - X1; Y - Y3","X - X1","X - X1",0.6128,0.6128
+3,199,"realinv","realdpi","X - Y; X - Y1; Y - X2","","",0,0
+3,199,"realinv","cpi","X - Y; X - X1; X - Y2; Y - Y1; Y - Y2; Y - Y3","X - Y; X - X1","X - Y; X - X1",1.0469,1.0469
+3,199,"realinv","m1","X - X1; Y - Y1; Y - Y2","X - X1","X - X1",0.6128,0.6128
+3,199,"realinv","tbilrate","X - Y1; X - Y; Y - Y3","","",0,0
+3,199,"realinv","unemp","X - Y; X - Y2; Y - Y1","X - Y2","X - Y2",4.3713,4.3713
+3,199,"realgovt","realdpi","X - X3","","",0,0
+3,199,"realgovt","cpi","X - X3; Y - Y1; Y - Y2; Y - Y3","","",0,0
+3,199,"realgovt","m1","X - X3; Y - Y1; Y - Y2","Y - Y2","Y - Y2",6.1347,6.1347
+3,199,"realgovt","tbilrate","X - X3; Y - Y2; Y - Y3","","",0,0
+3,199,"realgovt","unemp","X - X3; Y - Y1","","",0,0
+3,199,"realdpi","cpi","X - Y1; Y - Y1; Y - Y2; Y - Y3","","",0,0
+3,199,"realdpi","m1","Y - Y1; Y - Y2","Y - Y2","Y - Y2",6.1347,6.1347
+3,199,"realdpi","tbilrate","X - Y; Y - Y2; Y - Y3","Y - Y2","",0.9834,0
+3,199,"realdpi","unemp","X - Y; Y - X1; Y - Y1","","",0,0
+3,199,"cpi","m1","X - Y; X - X1; X - X2; X - Y2; X - X3; X - Y3; Y - Y1; Y - Y2","X - Y2","X - Y2",0.8095,0.8095
+3,199,"cpi","tbilrate","X - Y; X - X1; X - Y1; X - X2; X - X3; Y - Y2; Y - Y3","","",0,0
+3,199,"cpi","unemp","X - Y; X - X1; X - X2; X - X3; Y - Y1; Y - X2","X - Y","X - Y",4.5161,4.5161
+3,199,"m1","tbilrate","X - X1; X - Y1; X - X2; X - Y3; X - Y; Y - X1; Y - Y3","","",0,0
+3,199,"m1","unemp","X - Y; X - X1; X - X2; X - X3; Y - Y1","X - Y","X - Y",1.9137,1.9137
+3,199,"tbilrate","unemp","X - Y; X - X2; X - X3; Y - Y1; Y - X2","X - X2; Y - X2","Y - X2",5.8692,1.2582
+4,198,"realgdp","realcons","X - Y1; X - Y2; X - Y; Y - Y3","X - Y2","",7.0424,0
+4,198,"realgdp","realinv","X - X1; X - X2; X - Y","X - X1; X - X2","",17.5928,0
+4,198,"realgdp","realgovt","X - X1; X - X2; Y - Y3; Y - Y4","","",0,0
+4,198,"realgdp","realdpi","X - X1; X - Y1; X - X2; X - Y; Y - Y1; Y - X3","X - X1; X - X2","X - X1; X - X2",3.0208,3.0208
+4,198,"realgdp","cpi","X - X1; X - X2; X - Y2; Y - Y1; Y - Y2; Y - X3; Y - Y3","X - Y2","X - Y2",4.063,4.063
+4,198,"realgdp","m1","X - X1; X - X2; Y - Y1; Y - Y2","","",0,0
+4,198,"realgdp","tbilrate","X - X1; X - X2; X - Y2; X - Y; Y - Y3","","",0,0
+4,198,"realgdp","unemp","X - Y; X - Y2; Y - X1; Y - Y1; Y - X2; Y - Y2","X - Y2; Y - X2; Y - Y2","",4.0198,0
+4,198,"realcons","realinv","X - Y; X - X2; X - X3; Y - X1","X - Y; X - X2","X - Y; X - X2",10.3683,3.9738
+4,198,"realcons","realgovt","X - X1; X - X2; X - X3; Y - Y3; Y - Y4","","",0,0
+4,198,"realcons","realdpi","X - Y; X - Y1; X - X2; Y - X1; Y - Y1","","",0,0
+4,198,"realcons","cpi","X - X1; X - Y1; X - X2; Y - X1; Y - Y1; Y - Y2; Y - Y3","X - X1","X - X1",1.9592,1.3002
+4,198,"realcons","m1","X - X1; X - X2; X - X3; Y - Y1; Y - Y2","","",0,0
+4,198,"realcons","tbilrate","X - X1; X - Y1; X - X2; X - Y; Y - Y2; Y - Y3","Y - Y2","",0.0972,0
+4,198,"realcons","unemp","X - X1; X - X2; X - Y2; X - X3; X - Y; Y - X1; Y - Y1","X - X1; X - Y2","X - X1",5.4639,2.4768
+4,198,"realinv","realgovt","X - X1; Y - Y3; Y - Y4","X - X1","X - X1",0.3172,0.3172
+4,198,"realinv","realdpi","X - Y; X - Y1; Y - X2","","",0,0
+4,198,"realinv","cpi","X - Y; X - X1; X - Y2; Y - Y1; Y - Y2; Y - Y3","X - Y; X - X1","X - Y; X - X1",1.0567,0.9966
+4,198,"realinv","m1","X - X1; Y - Y1; Y - Y2","X - X1","X - X1",0.3172,0.3172
+4,198,"realinv","tbilrate","X - Y1; X - Y; Y - Y3","","",0,0
+4,198,"realinv","unemp","X - Y; X - X1; X - Y3; Y - Y1","X - Y3","X - Y3",5.8912,5.8912
+4,198,"realgovt","realdpi","X - X3; X - X4","","",0,0
+4,198,"realgovt","cpi","X - X3; X - X4; Y - Y1; Y - Y2; Y - Y3","","",0,0
+4,198,"realgovt","m1","X - X3; X - X4; Y - Y1; Y - Y2","","",0,0
+4,198,"realgovt","tbilrate","X - X3; X - X4; Y - Y2; Y - Y3","","",0,0
+4,198,"realgovt","unemp","X - X3; X - X4; Y - Y1","","",0,0
+4,198,"realdpi","cpi","X - Y1; Y - Y1; Y - Y2; Y - Y3","","",0,0
+4,198,"realdpi","m1","Y - Y1; Y - Y2","Y - Y2","Y - Y2",0.8741,0.8741
+4,198,"realdpi","tbilrate","X - Y; Y - Y2; Y - Y3","","",0,0
+4,198,"realdpi","unemp","X - Y; Y - X1; Y - Y1","","",0,0
+4,198,"cpi","m1","X - X1; X - X2; X - X3; X - Y3; X - Y; Y - Y1; Y - Y3; Y - X4","Y - X4","Y - X4",1.3458,1.3458
+4,198,"cpi","tbilrate","X - Y; X - X1; X - Y1; X - X2; X - X3; Y - Y2; Y - Y3","","",0,0
+4,198,"cpi","unemp","X - Y; X - X1; X - X2; X - X3; Y - Y1; Y - X4; Y - Y4","Y - Y4","Y - Y4",0.3494,0.3494
+4,198,"m1","tbilrate","X - X1; X - Y1; X - X2; X - Y3; X - Y; Y - X1; Y - Y3","","",0,0
+4,198,"m1","unemp","X - Y; X - X1; X - X2; X - X3; Y - Y1","X - Y","X - Y",1.8439,1.8439
+4,198,"tbilrate","unemp","X - Y; X - X2; X - X3; Y - Y1; Y - X2","X - X2; Y - X2","",6.2368,0
