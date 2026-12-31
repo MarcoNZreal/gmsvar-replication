@@ -1,7 +1,7 @@
 When conditional independence screening prevents structural recovery
 in bivariate vector autoregressions
 
-Replication of Section 4 and Table 2
+Replication of Table 2 (Section 5)
 =====================================
 Extract the archive, change to the directory containing this file and run
 

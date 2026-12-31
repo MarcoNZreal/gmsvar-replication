@@ -2,7 +2,7 @@ Order-aware screening and the general threshold
 ===============================================
 R code for Tables 3 and 4 and the United States data example in version 1.6 of
 "When conditional independence screening prevents structural recovery in
-bivariate vector autoregressions". Table 2 is reproduced by ../screening-spl.
+bivariate vector autoregressions". Table 2 is reproduced by ../screening.
 
 Only base R is needed. Change to this folder and run
 

@@ -4,7 +4,7 @@ Code, data and results behind three papers by M. Reale, A. Lin, G. Tunnicliffe W
 
 * **Paper 1** — *Graphical identification of structural vector autoregressions through lag exclusions: consistency and reliability* (main paper and supplement);
 * **Paper 2** — *Identification of structural vector autoregressions with R: the gmsvar package* (submitted to the Australian and New Zealand Journal of Statistics, Statistical Computing section).
-* **Screening paper** — *When conditional independence screening prevents structural recovery in bivariate vector autoregressions*. The [R replication instructions](screening-spl/README.txt) cover Table 2 and the link retention and candidate counts in Section 4. This revision uses standard R only. The v1.4 screening results remain available for the earlier draft.
+* **Screening paper** — *When conditional independence screening prevents structural recovery in bivariate vector autoregressions*. The [R replication instructions](screening/README.txt) cover Table 2 and the link retention and candidate counts in Section 5. The [order-aware instructions](screening-order-aware/README.txt) cover Tables 3 and 4 (Section 5) and the United States data example (Section 6). Both folders use standard R only. The v1.4 screening results remain available for the earlier draft.
 
 Paper 1 is on arXiv: 2611.40799.
 
@@ -18,7 +18,8 @@ remotes::install_github("MarcoNZreal/gmsvar@v0.5.0")
 
 | Folder | What it holds |
 |---|---|
-| [screening-spl/](screening-spl/) | Run `Rscript --vanilla screening_simulation.R` and `Rscript --vanilla verify.R` from this folder. The [results](screening-spl/results/) include all 16,000 replications. |
+| [screening/](screening/) | Run `Rscript --vanilla screening_simulation.R` and `Rscript --vanilla verify.R` from this folder. The [results](screening/results/) include all 16,000 replications. |
+| [screening-order-aware/](screening-order-aware/) | Run `Rscript --vanilla simulations.R`, `Rscript --vanilla us_macro.R` and `Rscript --vanilla verify.R` from this folder. The [results](screening-order-aware/results/) hold Tables 3 and 4 and the 36 pairs of United States series with one to four lags. |
 | `archive/` | The replication archive of the originally submitted manuscript, with two later changes applied: four scripts now set the penalty explicitly (`ebic_gamma = 0` in `kk_sim.R`, `k30_sim.R`, `run_gmsvar_R7.R`; a `gamma` argument in `order_sim.R`), and the application scripts use the window-row bootstrap of gmsvar 0.5.0 with 2000 resamples. Its own `README.md` describes the base study and the third-party packages. Scripts are run from `archive/`. |
 | `revision/scripts/` | Every study added during revision. Scripts are run from `revision/` (for example `cd revision; Rscript scripts/table4_050.R 3 K20,K25,K30`), except `k15_bic_050.R`, which is run from `archive/`. |
 | `revision/results/` | The result files the revision scripts write, so that every number can be checked without rerunning. |
