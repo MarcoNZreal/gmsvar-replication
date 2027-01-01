@@ -1,5 +1,5 @@
 When conditional independence screening prevents structural recovery
-in bivariate vector autoregressions
+in vector autoregressions
 
 Replication of Table 2 (Section 5)
 =====================================
